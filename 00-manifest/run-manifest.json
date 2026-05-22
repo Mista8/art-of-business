@@ -1,0 +1,124 @@
+{
+  "project_name": "Art of Business - Buku Strategi Bisnes",
+  "project_root": "c:\\Users\\E-BOOK BY WMB\\Buku Cerita\\Buku Dewasa\\Art of Business",
+  "topic": "Buku dewasa bertajuk \"Art of Business\" — panduan strategi bisnes komprehensif berasaskan Sun Tzu Art of War dan buku-buku bisnes terbaik dunia. Untuk tiga segmen: (1) orang yang nak mula bisnes, (2) pemilik bisnes sedia ada, (3) fokus self-improvement untuk businessman. Kandungan: strategi, mindset, sistem, marketing, sales, leadership, operasi, kewangan, growth, dan resilience.",
+  "document_type": "document",
+  "depth_mode": "standard",
+  "language": "ms-MY",
+  "output_formats": [
+    "html",
+    "pdf"
+  ],
+  "created_at": "2026-05-22T00:37:57.196Z",
+  "runtime": "deepdoc-mcp-enforcer",
+  "status": "workspace_created",
+  "artifact_root_lock": {
+    "project_root": "c:\\Users\\E-BOOK BY WMB\\Buku Cerita\\Buku Dewasa\\Art of Business",
+    "project_name": "Art of Business - Buku Strategi Bisnes",
+    "created_at": "2026-05-22T00:37:57.196Z",
+    "source": "deepdoc_create_workspace",
+    "policy": "All DeepDoc phase artifacts must be written inside this locked project root."
+  },
+  "artifact_contract": [
+    {
+      "phase": "intake",
+      "artifact": "00-intake/intake.json"
+    },
+    {
+      "phase": "workspace",
+      "artifact": "00-manifest/run-manifest.json"
+    },
+    {
+      "phase": "recovery_todo",
+      "artifact": "00-manifest/recovery-todo.json"
+    },
+    {
+      "phase": "routing",
+      "artifact": "01-routing/document-route.json"
+    },
+    {
+      "phase": "research_plan",
+      "artifact": "02-research-plan/research-plan.json"
+    },
+    {
+      "phase": "search_plan",
+      "artifact": "03-search/search-queries.json"
+    },
+    {
+      "phase": "evidence",
+      "artifact": "04-evidence/evidence-ledger.json"
+    },
+    {
+      "phase": "source_review",
+      "artifact": "04-evidence/source-review.json"
+    },
+    {
+      "phase": "task_synthesis",
+      "artifact": "05-synthesis/task-synthesis/*.json"
+    },
+    {
+      "phase": "category_synthesis",
+      "artifact": "05-synthesis/category-synthesis/*.json"
+    },
+    {
+      "phase": "project_synthesis",
+      "artifact": "05-synthesis/project-synthesis/project-synthesis.json"
+    },
+    {
+      "phase": "blueprint",
+      "artifact": "06-blueprint/document-blueprint.json"
+    },
+    {
+      "phase": "brainstorm_review",
+      "artifact": "internal-audit/brainstorm-review/*.json"
+    },
+    {
+      "phase": "section_writing",
+      "artifact": "07-draft/sections/*.json"
+    },
+    {
+      "phase": "citation_reference",
+      "artifact": "internal-audit/source-map.json"
+    },
+    {
+      "phase": "data_packaging",
+      "artifact": "08-data/*.json"
+    },
+    {
+      "phase": "visual_plan",
+      "artifact": "09-visual-plan/visual-plan.json"
+    },
+    {
+      "phase": "visual_render",
+      "artifact": "10-visuals/visual-manifest.json"
+    },
+    {
+      "phase": "template_layout",
+      "artifact": "11-templates/template-manifest.json"
+    },
+    {
+      "phase": "modular_assembly",
+      "artifact": "12-assembled/document.html"
+    },
+    {
+      "phase": "sanitizer",
+      "artifact": "13-final-sanitized/sanitizer-report.json"
+    },
+    {
+      "phase": "export_qa",
+      "artifact": "14-export/export-qa.json"
+    },
+    {
+      "phase": "final_review",
+      "artifact": "15-final-review/final-review.json"
+    },
+    {
+      "phase": "recovery_gate",
+      "artifact": "internal-audit/recovery-gate.json"
+    },
+    {
+      "phase": "run_report",
+      "artifact": "99-run-report/deepdoc-run-debug-report.json"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="ms"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Build-Measure-Learn — Besar</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0c1929;--gold:#b8943e;--paper:#fdfaf4;--white:#fefefe;--muted:#5a5f6b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);display:flex;justify-content:center;align-items:center;min-height:100vh;padding:40px 24px}
+.card{max-width:780px;width:100%;background:var(--white);border:1px solid rgba(0,0,0,.06);padding:44px 36px 32px;text-align:center}
+.card h4{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--navy);margin-bottom:36px;letter-spacing:-.01em}
+.nodes{display:flex;justify-content:center;align-items:center;gap:0;margin-bottom:28px;flex-wrap:wrap}
+.node{display:flex;flex-direction:column;align-items:center;width:170px}
+.circle{width:100px;height:100px;border-radius:50%;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;background:var(--white);margin-bottom:12px}
+.circle .word{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:700;color:var(--navy)}
+.node .desc{font-family:'Merriweather',serif;font-size:.65rem;color:var(--muted);font-style:italic;line-height:1.4;text-align:center}
+.arr{font-size:1.6rem;color:var(--gold);padding:0 24px;font-weight:300}
+.loop{margin-top:12px}
+.loop-text{font-family:'Cormorant Garamond',serif;font-size:.9rem;font-weight:700;color:var(--gold);letter-spacing:.03em;display:inline-flex;align-items:center;gap:10px}
+.loop-arr{font-size:1.3rem}
+.caption{font-family:'DM Sans',sans-serif;font-size:.58rem;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;margin-top:24px}
+@media(max-width:600px){.nodes{flex-direction:column;gap:14px}.arr{transform:rotate(90deg);padding:4px 0}}
+</style></head><body>
+<div class="card">
+<h4>Kitaran Build-Measure-Learn — Enjin Kejayaan Startup</h4>
+<div class="nodes">
+  <div class="node"><div class="circle"><div class="word">BINA</div></div><div class="desc">MVP paling ringkas<br>Eksperimen terkecil</div></div>
+  <div class="arr">&rarr;</div>
+  <div class="node"><div class="circle"><div class="word">UKUR</div></div><div class="desc">Data empirikal<br>Bukan pendapat atau andaian</div></div>
+  <div class="arr">&rarr;</div>
+  <div class="node"><div class="circle"><div class="word">BELAJAR</div></div><div class="desc">Wawasan boleh diambil tindak<br>Iterate atau pivot</div></div>
+</div>
+<div class="loop"><div class="loop-text"><span class="loop-arr">&#8634;</span> ULANGI KITARAN &mdash; SETIAP MINGGU <span class="loop-arr">&#8635;</span></div></div>
+<div class="caption">Sumber: Eric Ries, The Lean Startup (Crown Business, 2011)</div>
+</div>
+</body></html>

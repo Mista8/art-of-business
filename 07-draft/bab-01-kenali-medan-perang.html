@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Bab 1: Kenali Medan Perang — Art of Business</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0c1929; --ink:#1a1f2e; --cream:#faf7f0; --gold:#b8943e; --gold-light:#d4c094;
+  --burgundy:#722f37; --slate:#3d4554; --fog:#e8e3d9; --paper:#fdfaf4; --white:#fff;
+  --border:rgba(0,0,0,.06); --shadow:0 1px 0 rgba(0,0,0,.03),0 4px 24px rgba(0,0,0,.05);
+  --text:#2a2f3b; --muted:#5a5f6b; --rule:rgba(0,0,0,.07);
+  --max:760px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{font-family:'Merriweather','Georgia',serif;background:var(--paper);color:var(--text);line-height:1.9;font-size:20px;font-weight:400}
+.book-page{max-width:var(--max);margin:0 auto;padding:80px 48px 120px;background:var(--paper);position:relative}
+@media(max-width:768px){.book-page{padding:40px 22px 72px}}
+
+/* Chapter Header */
+.chapter-header{text-align:center;padding:64px 0 72px;border-bottom:2px solid var(--rule);margin-bottom:60px}
+.chapter-number{font-family:'DM Sans',sans-serif;font-size:.72rem;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:24px;font-weight:600}
+.chapter-header h1{font-family:'Cormorant Garamond','Georgia',serif;font-size:3.8rem;font-weight:700;color:var(--navy);line-height:1.16;letter-spacing:-.02em;margin-bottom:20px}
+.chapter-header h1 .sub{display:block;font-size:1.2rem;font-weight:400;color:var(--gold);margin-top:10px;line-height:1.55}
+.chapter-header .ornament{color:var(--gold);font-size:1.3rem;letter-spacing:.6em;margin-top:24px}
+
+/* Headings */
+h2{font-family:'Cormorant Garamond','Georgia',serif;font-size:2.3rem;font-weight:700;color:var(--navy);margin:72px 0 28px;line-height:1.3;letter-spacing:-.01em;position:relative;padding-top:36px}
+h2::before{content:'';position:absolute;top:0;left:0;width:56px;height:3px;background:var(--gold)}
+h3{font-family:'Cormorant Garamond','Georgia',serif;font-size:1.5rem;font-weight:700;color:var(--ink);margin:44px 0 16px}
+p{margin:0 0 1.4em;orphins:3;widows:3}
+p.lead{font-size:1.35rem;line-height:1.75;color:var(--slate);font-style:italic;margin-bottom:2.4em}
+p strong{color:var(--navy);font-weight:600}
+
+/* Pullquote */
+.pullquote{font-family:'Cormorant Garamond','Georgia',serif;font-size:1.65rem;line-height:1.5;color:var(--navy);text-align:center;padding:48px 36px;margin:56px 0;position:relative;font-weight:400;font-style:italic;letter-spacing:-.005em;background:linear-gradient(to bottom,transparent 0%,rgba(184,148,62,.05) 50%,transparent 100%)}
+.pullquote::before{content:'\201C';font-size:7rem;color:var(--gold);position:absolute;top:-28px;left:50%;transform:translateX(-50%);font-family:'Georgia',serif;line-height:1;opacity:.28}
+.pullquote .attr{display:block;margin-top:20px;font-size:.85rem;font-style:normal;color:var(--gold);font-family:'Cormorant Garamond',serif;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+
+/* Section Break */
+.section-break{text-align:center;margin:56px 0;color:var(--gold);font-size:1.1rem;letter-spacing:.5em}
+
+/* Author Voice */
+.author-voice{background:linear-gradient(135deg,rgba(184,148,62,.08),rgba(184,148,62,.02));border-left:3px solid var(--burgundy);padding:24px 28px;margin:36px 0;border-radius:0 2px 2px 0}
+.author-voice .label{font-family:'DM Sans',sans-serif;font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;color:var(--burgundy);font-weight:600;margin-bottom:8px}
+.author-voice p{font-size:1.1rem;font-style:italic;color:var(--slate);margin-bottom:0;line-height:1.7}
+.author-voice p strong{color:var(--ink)}
+
+/* Case Illustration */
+.case-illustration{background:var(--white);border:1px solid var(--border);border-radius:2px;margin:48px 0;box-shadow:var(--shadow);overflow:hidden}
+.case-illustration .label{font-family:'DM Sans',sans-serif;font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);padding:20px 28px 0;font-weight:600}
+.case-illustration .scene{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule)}
+.case-illustration .scene .panel{background:var(--white);padding:32px 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+.case-illustration .scene .panel .number{font-family:'DM Sans',sans-serif;font-size:.68rem;letter-spacing:.22em;color:var(--gold);font-weight:600;text-transform:uppercase}
+.case-illustration .scene .panel .icon{font-size:2.6rem;line-height:1;opacity:.7}
+.case-illustration .scene .panel .desc{font-size:.9rem;line-height:1.7;color:var(--slate);font-weight:400}
+@media(max-width:640px){.case-illustration .scene{grid-template-columns:1fr}}
+
+/* Professional Comic Strip */
+.comic-strip{background:var(--white);border:1px solid var(--border);border-radius:2px;margin:48px 0;box-shadow:var(--shadow);overflow:hidden}
+.comic-strip .strip-label{font-family:'DM Sans',sans-serif;font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);padding:20px 28px 0;font-weight:600}
+.comic-strip .strip-title{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--navy);padding:4px 28px 0;font-weight:600;margin-bottom:4px}
+.comic-strip .strip-body{padding:24px 28px 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;align-items:start}
+.comic-strip .strip-body .frame{border:1.5px solid #333;border-radius:4px;padding:20px 16px;text-align:center;background:var(--paper);display:flex;flex-direction:column;align-items:center;gap:10px;min-height:210px;justify-content:center}
+.comic-strip .strip-body .frame .scene-icon{font-size:3rem;line-height:1}
+.comic-strip .strip-body .frame .scene-text{font-size:.82rem;line-height:1.6;color:var(--slate)}
+.comic-strip .strip-body .frame .scene-label{font-family:'DM Sans',sans-serif;font-size:.65rem;letter-spacing:.18em;color:var(--gold);font-weight:600;text-transform:uppercase}
+.comic-strip .strip-caption{text-align:center;padding:0 28px 24px;font-size:.82rem;color:var(--muted)}
+@media(max-width:768px){.comic-strip .strip-body{grid-template-columns:1fr 1fr}}
+
+/* Data Table */
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:24px 0}
+thead th{font-family:'DM Sans',sans-serif;font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;font-weight:600;color:var(--muted);text-align:left;padding:10px 14px;border-bottom:2px solid var(--gold);background:transparent}
+tbody td{padding:14px;border-bottom:1px solid var(--rule);vertical-align:top;line-height:1.7}
+tbody tr:hover{background:rgba(184,148,62,.025)}
+
+/* Framework */
+.framework{background:var(--white);border:1px solid var(--border);border-radius:2px;padding:32px;margin:36px 0;box-shadow:var(--shadow)}
+.framework h4{font-family:'Cormorant Garamond',serif;font-size:1.15rem;color:var(--navy);margin-bottom:20px;text-align:center;font-weight:600}
+.framework-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--rule)}
+.framework-grid .cell{background:var(--paper);padding:20px 14px;text-align:center}
+.framework-grid .cell .num{font-family:'DM Sans',sans-serif;font-size:.65rem;letter-spacing:.15em;color:var(--gold);font-weight:600}
+.framework-grid .cell .title{font-family:'Cormorant Garamond',serif;font-size:.92rem;font-weight:600;color:var(--navy);margin:6px 0}
+.framework-grid .cell .desc{font-size:.78rem;color:var(--muted);line-height:1.5}
+@media(max-width:768px){.framework-grid{grid-template-columns:1fr}}
+
+/* YOUR TURN Workbook */
+.workbook{background:var(--white);border:2px dashed rgba(184,148,62,.35);border-radius:2px;padding:28px 32px;margin:36px 0}
+.workbook .wb-label{font-family:'DM Sans',sans-serif;font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:8px}
+.workbook h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--navy);margin-bottom:16px;font-weight:600}
+.workbook textarea{width:100%;min-height:100px;border:1px solid var(--border);padding:14px;font-family:'Merriweather',serif;font-size:1rem;background:var(--paper);border-radius:2px;resize:vertical;margin:8px 0}
+.workbook .hint{font-size:.78rem;color:var(--muted);margin-top:4px}
+
+/* Lesson Box */
+.lesson-box{background:var(--white);border-left:3px solid var(--gold);padding:28px 32px;margin:36px 0;box-shadow:var(--shadow);border-radius:0 2px 2px 0}
+.lesson-box h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;color:var(--navy);margin-bottom:10px;font-weight:600}
+
+/* Data callout */
+.data-callout{background:var(--navy);color:#c8cdd5;padding:28px 32px;margin:36px 0;border-radius:2px;text-align:center}
+.data-callout .big-num{font-family:'Cormorant Garamond',serif;font-size:3.5rem;color:var(--gold);font-weight:700;line-height:1;display:block}
+.data-callout .desc{font-size:.95rem;margin-top:8px;font-weight:400}
+.data-callout .source{font-size:.7rem;color:var(--muted);margin-top:4px}
+
+/* Citation */
+.citation{font-family:'DM Sans',sans-serif;font-size:.85rem;font-weight:600;color:var(--slate);line-height:1.8;padding:20px 0;margin:28px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.citation strong{color:var(--navy);font-weight:700}
+
+/* Key Takeaways */
+.takeaway{background:linear-gradient(135deg,rgba(184,148,62,.07),rgba(184,148,62,.02));border:1px solid rgba(184,148,62,.25);border-radius:2px;padding:36px;margin:56px 0}
+.takeaway h3{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--navy);margin-top:0;font-weight:600}
+.takeaway ol{counter-reset:take;padding-left:0;list-style:none}
+.takeaway ol li{counter-increment:take;padding:12px 0 12px 40px;position:relative;border-bottom:1px solid rgba(0,0,0,.04);font-size:1rem;line-height:1.7}
+.takeaway ol li::before{content:counter(take);position:absolute;left:0;top:12px;width:26px;height:26px;background:var(--gold);color:#fff;border-radius:50%;text-align:center;line-height:26px;font-family:'Cormorant Garamond',serif;font-size:.72rem;font-weight:700}
+
+/* Action Steps */
+.action-steps{background:var(--navy);color:#c8cdd5;padding:36px;margin:56px 0;border-radius:2px}
+.action-steps h3{color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:1.25rem;margin-top:0;font-weight:600}
+.action-steps ol{padding-left:22px}
+.action-steps ol li{color:#c8cdd5;margin:14px 0;font-size:.95rem;line-height:1.8}
+.action-steps ol li strong{color:#fff}
+
+/* Closing Punch */
+.closing-punch{text-align:center;padding:64px 0 0;margin-top:64px;border-top:2px solid var(--rule)}
+.closing-punch .cp-quote{font-family:'Cormorant Garamond',serif;font-size:1.8rem;line-height:1.45;color:var(--navy)}
+.closing-punch .cp-bridge{font-family:'Cormorant Garamond',serif;font-size:.85rem;color:var(--gold);margin-top:32px;letter-spacing:.15em;text-transform:uppercase;font-weight:600}
+
+/* Page Footer */
+.page-footer{text-align:center;margin-top:48px;padding-top:24px;border-top:1px solid var(--rule);font-family:'DM Sans',sans-serif;font-size:.7rem;letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
+
+blockquote{border-left:3px solid var(--gold);padding:16px 24px;margin:28px 0;color:var(--slate);background:rgba(184,148,62,.03);font-size:1.05rem;font-weight:400}
+
+/* Comparison grid */
+.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0}
+.compare-grid .col{background:var(--white);padding:24px;border:1px solid var(--border);border-radius:2px}
+.compare-grid .col h4{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--navy);margin-bottom:12px;text-align:center}
+.compare-grid .col.red h4{color:var(--burgundy)}
+.compare-grid .col.green h4{color:#2e7d32}
+@media(max-width:640px){.compare-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<article class="book-page">
+
+<!-- ═══════════════ CHAPTER HEADER ═══════════════ -->
+<header class="chapter-header">
+  <div class="chapter-number">Bahagian I &middot; The Art of Starting &middot; Bab 1</div>
+  <h1>Kenali Medan Perang
+    <span class="sub">Lima Faktor Sun Tzu dan Seni Memahami Diri, Pasaran, serta Pesaing Sebelum Langkah Pertama Diambil</span>
+  </h1>
+  <div class="ornament">&#9670; &nbsp; &#9670; &nbsp; &#9670;</div>
+</header>
+
+<!-- ═══════════════ CHAPTER VISUAL ═══════════════ -->
+<div style="margin:24px 0 40px;text-align:center">
+  <img src="../10-visuals/images/bab1-terrain-map.png" alt="Visual Strategik" style="width:100%;max-width:720px;height:auto;border-radius:2px;box-shadow:var(--shadow);opacity:.92" onerror="this.style.display='none'">
+  <div style="font-family:'Cormorant Garamond',serif;font-size:.65rem;letter-spacing:.25em;color:var(--muted);text-transform:uppercase;margin-top:6px">Visual Strategik — Lima Faktor &mdash; Aliran Mengenali Medan Perang</div>
+</div>
+
+<!-- ═══════════════ OPENING ═══════════════ -->
+<div class="pullquote">
+  Jika engkau kenali dirimu dan kenali musuhmu,<br>
+  engkau tidak perlu gentar akan hasil seratus pertempuran.<br>
+  Jika engkau kenali dirimu tetapi tidak musuhmu,<br>
+  untuk setiap kemenangan engkau juga akan mengecapi kekalahan.<br>
+  Jika engkau tidak kenali dirimu mahupun musuhmu,<br>
+  engkau akan tewas dalam setiap pertempuran.
+  <span class="attr">Sun Tzu &middot; The Art of War &middot; Bab 3 &amp; 10 &middot; circa 500 SM</span>
+</div>
+
+<p class="lead">Bayangkan anda berdiri di pinggir sebuah lembah yang luas, pada waktu subuh. Kabus masih menyelimuti tanah. Di hadapan anda terbentang medan yang belum dikenali — bukit, sungai, hutan belantara, dan di sebaliknya, pesaing-pesaing yang sudah bertapak bertahun-tahun lamanya. Anda membawa idea. Semangat. Modal yang terhad — mungkin hasil simpanan bertahun-tahun, mungkin pinjaman daripada keluarga yang percayakan anda. Tetapi satu soalan menghantui fikiran: <em>adakah saya benar-benar bersedia?</em></p>
+
+<div class="author-voice">
+  <div class="label">Dari Penulis</div>
+  <p>Ketika saya mula-mula menceburi dunia perniagaan lima belas tahun yang lalu, saya membuat kesilapan yang sama yang dibuat oleh hampir setiap usahawan kali pertama: <strong>saya melompat sebelum melihat.</strong> Saya ada semangat. Saya ada sedikit modal. Apa yang saya TIDAK ada adalah pemahaman yang jelas tentang medan yang saya masuki. Akibatnya, saya kehilangan hampir RM200,000 dalam tempoh dua tahun — wang yang mengambil masa tujuh tahun untuk saya kumpulkan semula. Bab ini adalah hasil daripada kesilapan itu. Jika saya boleh menyelamatkan seorang pembaca daripada melalui apa yang saya lalui, maka bab ini telah menjalankan tugasnya.</p>
+</div>
+
+<p>Sun Tzu, jeneral dan ahli falsafah China yang hidup 2,500 tahun dahulu, meninggalkan sebuah risalah strategi yang sehingga kini dikaji di akademi tentera, sekolah perniagaan, dan bilik lembaga pengarah di seluruh dunia. Karya beliau, <em>The Art of War</em>, mengandungi tiga belas bab yang pendek tetapi amat padat — setiap satunya sarat dengan kebijaksanaan yang melampaui konteks ketenteraan. Apa yang menakjubkan ialah: <strong>setiap prinsip yang ditulis pada 500 SM masih relevan dalam dunia perniagaan hari ini.</strong> Kenapa? Kerana sifat manusia tidak berubah. Persaingan, strategi, ketamakan, ketakutan, keberanian — ini semua adalah emosi dan dinamik yang wujud tanpa mengira era.</p>
+
+<!-- ═══════════════ FAILURE STORIES ═══════════════ -->
+<div class="section-break">&#9670; &nbsp; &#9670; &nbsp; &#9670;</div>
+
+<h2>Mereka Yang Gagal Kerana Tidak Mengenali Medan</h2>
+
+<p>Sebelum kita belajar cara yang betul, mari kita lihat apa yang berlaku apabila prinsip ini diabaikan. Ini bukan cerita untuk menakutkan anda. Ini adalah cermin — supaya anda tidak mengulangi kesilapan yang sama.</p>
+
+<div class="compare-grid">
+  <div class="col red">
+    <h4>&#128308; Kegagalan: Krispy Kreme Malaysia (2008&ndash;2012)</h4>
+    <p>Krispy Kreme memasuki pasaran Malaysia dengan penuh keyakinan pada 2008 — pasaran Asia Tenggara yang "belum diterokai." Mereka membuka cawangan besar di lokasi premium. Apa yang mereka <strong>tidak</strong> lakukan? Mengkaji bahawa pengguna Malaysia sudah mempunyai hubungan emosi yang mendalam dengan jenama tempatan seperti Big Apple Donuts, yang menawarkan produk <em>halal</em> yang disahkan dan harga yang lebih rendah. Krispy Kreme <strong>tidak mengenali "Bumi"</strong> — medan persaingan tempatan. Menjelang 2012, kebanyakan cawangan mereka ditutup, dengan kerugian dianggarkan melebihi RM50 juta.</p>
+  </div>
+  <div class="col green">
+    <h4>&#128994; Kejayaan: Tealive (2017&ndash;sekarang)</h4>
+    <p>Apabila Bryan Loo kehilangan hak francais Chatime pada 2017 — satu krisis yang boleh memusnahkan perniagaan beliau — beliau TIDAK panik. Kenapa? Kerana beliau <strong>sudah mengenali medannya dengan mendalam.</strong> Beliau tahu pelanggan Malaysia sukakan minuman teh mutiara. Beliau tahu di mana lokasi strategik. Beliau tahu apa yang pesaing tidak tawarkan. Dalam masa kurang dari setahun, beliau melancarkan Tealive — dan kini mempunyai lebih 700 cawangan di seluruh dunia. Beliau menang kerana beliau sudah <em>menang dalam fikirannya</em> sebelum bertempur di pasaran.</p>
+  </div>
+</div>
+
+<div class="data-callout">
+  <span class="big-num">42%</span>
+  <div class="desc">daripada perbezaan antara kejayaan dan kegagalan startup adalah disebabkan oleh MASA (timing) &mdash; faktor yang TIDAK BOLEH dikawal, tetapi MESTI difahami.</div>
+  <div class="source">Bill Gross, TED Talk "The Single Biggest Reason Why Startups Succeed" (2015) &mdash; analisis 200 syarikat</div>
+</div>
+
+<table>
+  <thead><tr><th>Syarikat</th><th>Tahun</th><th>Kenapa Gagal</th><th>Faktor Sun Tzu Yang Diabaikan</th><th>Pelajaran</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Webvan</strong></td><td>1999&ndash;2001</td><td>Perkhidmatan penghantaran runcit. Mengumpul $800 juta, bankrap dalam 2 tahun. Infrastruktur internet belum bersedia.</td><td><strong>Langit</strong> (Timing) &mdash; masuk terlalu awal.</td><td>Produk yang hebat pada masa yang salah = kegagalan.</td></tr>
+    <tr><td><strong>Quibi</strong></td><td>2020</td><td>Platform video pendek. $1.75 bilion dilaburkan. Ditutup selepas 6 bulan.</td><td><strong>Bumi</strong> (Medan) &mdash; tidak memahami bahawa TikTok dan YouTube sudah menguasai pasaran video pendek.</td><td>Pesaing yang sedia ada tidak boleh diabaikan.</td></tr>
+    <tr><td><strong>Nokia</strong></td><td>2007&ndash;2013</td><td>Penguasa telefon bimbit global. Gagal bertindak balas terhadap iPhone.</td><td><strong>Komander</strong> &mdash; kepimpinan terlalu selesa, kurang keberanian untuk berubah.</td><td>Kejayaan lalu bukan jaminan kejayaan hadapan.</td></tr>
+    <tr><td><strong>Kodak</strong></td><td>1975&ndash;2012</td><td>Pencipta kamera digital pertama (1975!). Tetapi enggan beralih dari filem.</td><td><strong>Kaedah &amp; Disiplin</strong> &mdash; sistem insentif dalaman menghalang inovasi.</td><td>Jangan jatuh cinta dengan produk lama anda.</td></tr>
+  </tbody>
+</table>
+
+<div class="citation"><strong>Sumber:</strong> Bill Gross, TED Talk (2015) &mdash; analisis 200 syarikat. Clayton Christensen, <em>The Innovator's Dilemma</em> (Harvard Business Review Press, 1997) &mdash; kajian kes terperinci tentang Nokia, Kodak, dan disruption. Laporan kewangan Webvan (SEC Filing, 2001). Laporan penutupan Quibi (Wall Street Journal, 2020).</div>
+
+<!-- ═══════════════ ALI'S STORY OPENS ═══════════════ -->
+<div class="case-illustration">
+  <div class="label">Kajian Kes — Ali, 34 Tahun, Bekas Pengurus Bank</div>
+  <div class="scene">
+    <div class="panel"><div class="number">Babak I &middot; Kebingungan</div><div class="icon">&#9719;</div><div class="desc">Ali meletakkan jawatan selepas lapan tahun di sektor perbankan &mdash; pekerjaan yang stabil, gaji tetap, masa depan yang terjamin. Tetapi hatinya tidak tenang. Impiannya: membuka kafe. Simpanannya: RM80,000. Masalahnya: setiap kali dia duduk dengan kertas kosong, fikirannya menjadi kosong. "Semua orang kata <em>buat sahaja</em>. Tapi aku rasa ada sesuatu yang tak kena." Tiga bulan berlalu. Duit simpanan semakin susut tanpa sebarang pendapatan. Kertas masih kosong.</div></div>
+    <div class="panel"><div class="number">Babak II &middot; Tiga Soalan</div><div class="icon">&#9743;</div><div class="desc">Seorang rakan, Rizal &mdash; pengusaha rangkaian bakeri yang telah bertahan dua belas tahun, melalui dua kemelesetan ekonomi, dan menguruskan 45 kakitangan &mdash; bertanya tiga soalan semasa minum kopi di kedai mamak: "Ali, kau dah kenal diri kau sendiri sebagai usahawan? Kau dah study market kafe kat area kau? Kau tahu siapa tiga pesaing utama kau dan apa weakness diorang?" Ali memandang kopinya. Dia tidak dapat menjawab satu pun.</div></div>
+    <div class="panel"><div class="number">Babak III &middot; Kebangkitan</div><div class="icon">&#128200;</div><div class="desc">Ali mengambil masa dua minggu. Dia menulis SWOT dirinya sendiri &mdash; mengakui beliau lemah dalam pemasaran tetapi kuat dalam operasi dan pengurusan kewangan. Dia melawat 15 kafe sebagai pelanggan misteri, mencatat segala pemerhatian dalam buku nota. Dia membaca lebih 200 ulasan Google untuk semua kafe dalam radius 5km. Dari data ini, dia menemui satu jurang: <strong>tiada kafe yang menawarkan ruang kerja yang tenang dengan WiFi laju untuk pekerja bebas selepas pukul 5 petang.</strong> Buat pertama kalinya, Ali nampak medan dengan jelas. Dia tahu <em>di mana</em> hendak melangkah.</div></div>
+  </div>
+</div>
+
+<p>Kisah Ali adalah kisah yang berulang di kalangan beribu-ribu bakal usahawan setiap tahun di Malaysia. Semangat membara. Idea yang dirasakan hebat. Tetapi persiapan strategik yang hampir kosong. Mereka melompat ke dalam perniagaan dengan <strong>harapan, bukan strategi.</strong> Dan apabila realiti pasaran mencecah mereka — pesaing yang lebih kuat, pelanggan yang tidak datang, modal yang semakin susut — mereka bertanya: <em>kenapa aku gagal?</em></p>
+
+<p>Jawapannya, hampir tanpa pengecualian, kembali kepada perkara asas yang Sun Tzu ajarkan 2,500 tahun dahulu: <strong>mereka tidak mengenali medan perang sebelum melangkah.</strong></p>
+
+<div class="workbook">
+  <div class="wb-label">YOUR TURN &mdash; Latihan 1</div>
+  <h4>Di Manakah Anda Sekarang?</h4>
+  <p style="font-size:.95rem;color:var(--slate);margin-bottom:16px">Ambil masa 5 minit. Tulis jawapan anda dengan jujur. Ini hanya untuk anda sendiri.</p>
+  <p style="font-weight:600;font-size:.9rem">1. Apakah yang PALING anda takutkan tentang memulakan perniagaan?</p>
+  <textarea placeholder="Tulis di sini..."></textarea>
+  <p style="font-weight:600;font-size:.9rem;margin-top:16px">2. Apakah yang anda SUDAH tahu tentang pasaran yang anda ingin masuki? Senaraikan.</p>
+  <textarea placeholder="Tulis di sini..."></textarea>
+  <p style="font-weight:600;font-size:.9rem;margin-top:16px">3. Apakah yang anda BELUM tahu tetapi PERLU tahu?</p>
+  <textarea placeholder="Tulis di sini..."></textarea>
+  <p class="hint">Tip: Jika ruangan ketiga lebih panjang daripada ruangan kedua &mdash; anda belum bersedia. Dan itu OK. Bab ini akan membantu anda mengisi ruang-ruang kosong tersebut.</p>
+</div>
+
+<!-- ═══════════════ LIMA FAKTOR SUN TZU ═══════════════ -->
+<div class="section-break">&#9670; &nbsp; &#9670; &nbsp; &#9670;</div>
+
+<h2>Lima Faktor Sun Tzu &mdash; Kerangka Strategik Yang Tidak Lapuk Dek Zaman</h2>
+
+<p>Dalam bab pertama <em>The Art of War</em> yang bertajuk <em>"Laying Plans,"</em> Sun Tzu menulis:</p>
+
+<blockquote>
+"The art of war is governed by five constant factors, to be taken into account in one's deliberations, when seeking to determine the conditions obtaining in the field. These are: (1) The Moral Law; (2) Heaven; (3) Earth; (4) The Commander; (5) Method and Discipline. He who knows them will be victorious; he who knows them not will fail."
+<span style="display:block;margin-top:8px;font-style:normal;font-size:.85rem">&mdash; Sun Tzu, The Art of War, Bab 1 &mdash; terjemahan Lionel Giles (1910)</span>
+</blockquote>
+
+<div class="framework">
+  <h4>Kerangka Lima Faktor Sun Tzu &mdash; Terjemahan Untuk Perniagaan Moden</h4>
+  <div class="framework-grid">
+    <div class="cell"><div class="num">Faktor I</div><div class="title">Undang-Undang Moral</div><div class="desc"><strong>Misi, Budaya, Tujuan.</strong> "That which causes the people to be in complete accord with their ruler." Adakah anda dan pasukan anda percaya pada misi ini? Adakah anda sanggup menderita untuknya?</div></div>
+    <div class="cell"><div class="num">Faktor II</div><div class="title">Langit</div><div class="desc"><strong>Masa dan Musim.</strong> "Night and day, cold and heat, times and seasons." Adakah sekarang masa yang sesuai? Apakah trend, kitaran ekonomi, dan peralihan teknologi yang mempengaruhinya?</div></div>
+    <div class="cell"><div class="num">Faktor III</div><div class="title">Bumi</div><div class="desc"><strong>Medan dan Jarak.</strong> "Distances, danger, security, open ground, narrow passes." Siapa pesaing? Berapa besar pasaran? Di manakah pelanggan? Apakah halangan kemasukan?</div></div>
+    <div class="cell"><div class="num">Faktor IV</div><div class="title">Komander</div><div class="desc"><strong>Kualiti Pemimpin.</strong> "Wisdom, sincerity, benevolence, courage, strictness." Adakah ANDA memiliki lima kualiti ini? Yang mana kelemahan terbesar anda?</div></div>
+    <div class="cell"><div class="num">Faktor V</div><div class="title">Kaedah &amp; Disiplin</div><div class="desc"><strong>Sistem dan Organisasi.</strong> "Marshaling of the army, control of expenditure." Adakah operasi anda tersusun? Adakah rantaian bekalan kukuh? Atau semuanya bergantung pada ingatan anda sendiri?</div></div>
+  </div>
+</div>
+
+<p>Mark R. McNeilly, dalam <em>Sun Tzu and the Art of Business</em> (Oxford University Press) &mdash; yang mendokumentasikan aplikasi prinsip-prinsip ini oleh eksekutif di Microsoft, FedEx, dan syarikat Fortune 500 yang lain &mdash; menulis: <em>"Sun Tzu's principles are as relevant to the boardroom as they are to the battlefield. The competitive landscape may have changed, but the strategic principles remain constant because they are based on human nature, not technology."</em></p>
+
+<p>Mari kita selami setiap faktor dengan mendalam. Ini bukan sekadar teori. Ini adalah alat yang akan anda gunakan sepanjang perjalanan keusahawanan anda.</p>
+
+<div class="citation"><strong>Sumber:</strong> Sun Tzu, <em>The Art of War</em>, Bab 1. Mark R. McNeilly, <em>Sun Tzu and the Art of Business: Six Strategic Principles for Managers</em> (Oxford University Press). Mark Smith, <em>The Entrepreneur's Guide to the Art of War</em> (Arcturus, 2021), Bab 1 &mdash; Laying Plans for Business.</div>
+
+<!-- ═══════════════ FACTOR 1: MORAL LAW ═══════════════ -->
+<h2>Faktor Pertama: Undang-Undang Moral &mdash; Misi Yang Menyatukan, Tujuan Yang Menggerakkan</h2>
+
+<p>Sun Tzu meletakkan "Undang-Undang Moral" sebagai <strong>faktor pertama</strong> &mdash; mendahului cuaca, mendahului bentuk muka bumi, mendahului kualiti komander, mendahului segala-galanya. Ini bukan kebetulan. Beliau mendefinisikannya sebagai <em>"that which causes the people to be in complete accord with their ruler, so that they will follow him regardless of their lives, undismayed by any danger."</em></p>
+
+<p>Dalam konteks perniagaan, Undang-Undang Moral adalah soalan paling asas dan paling penting: <strong>KENAPA perniagaan ini mesti wujud?</strong> Bukan "apa yang kita jual." Bukan "bagaimana kita menjualnya." Tetapi KENAPA.</p>
+
+<h3>Simon Sinek dan Golden Circle: 2,500 Tahun Kemudian</h3>
+
+<p>Simon Sinek, dalam <em>Start With Why</em> (2009) &mdash; sebuah buku yang lahir daripada TED Talk yang telah ditonton lebih 60 juta kali &mdash; menghujahkan bahawa syarikat dan pemimpin yang paling berjaya di dunia beroperasi dari dalam ke luar: WHY &rarr; HOW &rarr; WHAT. Beliau memanggilnya <strong>Golden Circle.</strong> Kebanyakan syarikat bermula dengan WHAT &mdash; "kami menjual kopi." Yang hebat bermula dengan WHY &mdash; "kami percaya setiap orang patut memulakan hari dengan momen yang tenang dan penuh inspirasi."</p>
+
+<div class="pullquote">
+  People don't buy WHAT you do. They buy WHY you do it. The goal is not to do business with everybody who needs what you have. The goal is to do business with people who believe what you believe.
+  <span class="attr">Simon Sinek &middot; Start With Why &middot; 2009</span>
+</div>
+
+<p>Ini adalah selari sepenuhnya dengan Undang-Undang Moral Sun Tzu &mdash; 2,500 tahun kemudian, dinyatakan semula dalam bahasa perniagaan moden. Apabila pasukan anda percaya pada WHY, mereka tidak perlu "dimotivasikan." Mereka tidak perlu "supervised." Mereka bergerak sendiri — kerana mereka percaya.</p>
+
+<div class="lesson-box">
+<h4>Contoh Konkrit: Dua Syarikat, Dua Nasib</h4>
+<p><strong>Airbnb (2008):</strong> Pada tahun 2008, Airbnb hampir bankrap. Brian Chesky dan Joe Gebbia menjual bijirin sarapan untuk membiayai operasi. Tetapi mereka tidak berputus asa. Kenapa? Kerana WHY mereka bukan "menempah bilik." WHY mereka adalah <em>"belong anywhere"</em> &mdash; sebuah dunia di mana sesiapa sahaja boleh merasa seperti di rumah, di mana-mana sahaja. Kepercayaan inilah &mdash; Undang-Undang Moral versi moden &mdash; yang membolehkan mereka bertahan sehingga Airbnb kini bernilai lebih $100 bilion.</p>
+<p><strong>WeWork (2019):</strong> WeWork mempunyai WHY yang hebat dalam pemasaran: <em>"elevate the world's consciousness."</em> Tetapi realitinya berbeza. WHY mereka sebenarnya adalah <em>"membuat pengasas kaya dengan cepat."</em> Apabila dokumen IPO mereka terbongkar &mdash; mendedahkan tadbir urus yang lemah, perbelanjaan mewah, dan konflik kepentingan &mdash; seluruh pasaran melihat bahawa Undang-Undang Moral mereka adalah palsu. Valuasi menjunam dari $47 bilion kepada hampir bankrap dalam masa beberapa minggu.</p>
+</div>
+
+<p><strong>Pengajaran:</strong> Undang-Undang Moral tidak boleh dipalsukan. Anda boleh menulis apa sahaja di laman web anda. Tetapi pasukan anda, pelanggan anda, dan &mdash; akhirnya &mdash; pasaran akan mengetahui kebenarannya.</p>
+
+<div class="workbook">
+  <div class="wb-label">YOUR TURN &mdash; Latihan 2</div>
+  <h4>Apakah WHY Anda?</h4>
+  <p style="font-size:.95rem;color:var(--slate);margin-bottom:12px">Jangan tulis apa yang anda JUAL. Tulis KENAPA ia penting. Gunakan format ini:</p>
+  <p style="font-size:.9rem;color:var(--muted);margin-bottom:16px">"Saya percaya bahawa ____________________________________ . Oleh itu, saya membina perniagaan yang ____________________________________ ."</p>
+  <textarea placeholder="Contoh: Saya percaya bahawa setiap usahawan Malaysia berhak mendapat akses kepada ilmu strategi bertaraf dunia dalam bahasa ibunda mereka. Oleh itu, saya membina perniagaan penerbitan yang menghasilkan buku-buku bisnes berkualiti tinggi dalam Bahasa Melayu."></textarea>
+  <p class="hint">Jika WHY anda berbunyi seperti boleh ditukar kepada mana-mana perniagaan lain, ia belum cukup spesifik. WHY yang kuat akan mengecualikan sesetengah orang &mdash; dan itulah matlamatnya.</p>
+</div>
+
+<div class="citation"><strong>Sumber Utama:</strong> Simon Sinek, <em>Start With Why: How Great Leaders Inspire Everyone to Take Action</em> (Portfolio, 2009), Bab 1&ndash;4. Sun Tzu, Bab 1. Mike Isaac, <em>Super Pumped: The Battle for Uber</em> &mdash; analisis tentang kepentingan budaya syarikat.</div>
+
+<!-- ═══════════════ FACTOR 2: HEAVEN ═══════════════ -->
+<h2>Faktor Kedua: Langit &mdash; Masa, Musim, dan Kuasa Yang Tidak Dapat Dikawal</h2>
+
+<p>"Heaven signifies night and day, cold and heat, times and seasons," tulis Sun Tzu. Ini adalah faktor yang anda <strong>tidak boleh kawal</strong> &mdash; tetapi <strong>mesti anda fahami</strong> dengan mendalam. Dalam perniagaan moden, "Langit" merujuk kepada masa pasaran (<em>market timing</em>), kitaran ekonomi, perubahan teknologi, peralihan generasi, dan peristiwa geopolitik.</p>
+
+<div class="data-callout">
+  <span class="big-num">42%</span>
+  <div class="desc">Timing adalah faktor #1 yang membezakan startup yang berjaya daripada yang gagal. Mengalahkan idea, pasukan, model perniagaan, dan pendanaan.</div>
+  <div class="source">Bill Gross, TED Talk 2015 &mdash; "The Single Biggest Reason Why Startups Succeed"</div>
+</div>
+
+<p>Bill Gross, pengasas Idealab &mdash; sebuah inkubator startup yang telah melahirkan lebih 150 syarikat &mdash; menjalankan analisis terhadap 200 syarikat. Beliau menilai setiap syarikat berdasarkan lima faktor: idea, pasukan, model perniagaan, pendanaan, dan masa. Hasilnya mengejutkan: <strong>masa menduduki tempat pertama dengan 42%,</strong> mengatasi pasukan (32%) dan idea (28%).</p>
+
+<table>
+  <thead><tr><th>Syarikat</th><th>Konsep</th><th>Tahun</th><th>Kenapa Gagal / Berjaya</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Webvan</strong></td><td>Penghantaran runcit dalam talian</td><td>1999</td><td>Terlalu awal. Internet belum meluas. Logistik terlalu mahal. Kerugian $800 juta.</td></tr>
+    <tr><td><strong>Instacart</strong></td><td>Penghantaran runcit dalam talian</td><td>2012</td><td>Masa yang tepat. Telefon pintar meluas. Orang sudah biasa dengan aplikasi. Bernilai berbilion dolar.</td></tr>
+    <tr><td><strong>Friendster</strong></td><td>Rangkaian sosial</td><td>2002</td><td>Terlalu awal. Infrastruktur pelayan tidak mencukupi. Pengalaman pengguna perlahan. Gagal.</td></tr>
+    <tr><td><strong>Facebook</strong></td><td>Rangkaian sosial</td><td>2004</td><td>Masa yang lebih baik. Infrastruktur lebih maju. Pelancaran eksklusif universiti demi universiti. Berjaya.</td></tr>
+    <tr><td><strong>Palm Pilot</strong></td><td>PDA / komputer mudah alih</td><td>1996</td><td>Terlalu awal. Teknologi skrin sentuh masih primitif. Bateri lemah. Gagal bertahan.</td></tr>
+    <tr><td><strong>iPhone</strong></td><td>Telefon pintar</td><td>2007</td><td>Masa yang sempurna. Teknologi skrin sentuh, bateri, dan rangkaian data sudah matang. Revolusi.</td></tr>
+  </tbody>
+</table>
+
+<p>Perhatikan satu perkara: <strong>idea yang SAMA boleh gagal atau berjaya bergantung pada MASA.</strong> Ini adalah "Langit" versi data moden. Anda mungkin mempunyai produk yang cemerlang, pasukan yang hebat, dan strategi yang mantap. Tetapi jika anda memasuki pasaran pada masa yang salah &mdash; anda akan gagal.</p>
+
+<div class="author-voice">
+  <div class="label">Dari Penulis &mdash; Refleksi Peribadi</div>
+  <p>Saya pernah menasihati seorang kawan yang ingin membuka kedai buku fizikal pada tahun 2020 &mdash; ketika pandemik melanda dan semua orang beralih ke buku digital. Saya katakan kepadanya: "Saya tidak meragui keupayaan kamu sebagai penjual buku. Tetapi saya meragui <strong>masanya.</strong>" Dia tetap meneruskan. Kedainya bertahan lapan bulan. "Langit" tidak memihak kepadanya &mdash; dan dia tidak menghiraukannya. Jangan ulangi kesilapan ini. Tanda soal tentang masa bukanlah alasan untuk tidak bertindak. Tetapi ia adalah alasan untuk <strong>berfikir dengan lebih mendalam</strong> sebelum anda meletakkan wang anda di atas meja.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-label">YOUR TURN &mdash; Latihan 3</div>
+  <h4>Kenapa SEKARANG?</h4>
+  <p style="font-size:.95rem;color:var(--slate);margin-bottom:16px">Jawab soalan-soalan ini dengan spesifik:</p>
+  <p style="font-weight:600;font-size:.9rem">1. Mengapa perniagaan ini perlu dimulakan SEKARANG, bukan dua tahun lepas, bukan dua tahun akan datang?</p>
+  <textarea placeholder="Tulis di sini..."></textarea>
+  <p style="font-weight:600;font-size:.9rem;margin-top:16px">2. Apakah perubahan dalam teknologi, demografi, regulasi, atau budaya yang menjadikan sekarang masa yang tepat?</p>
+  <textarea placeholder="Tulis di sini..."></textarea>
+  <p style="font-weight:600;font-size:.9rem;margin-top:16px">3. Apakah risiko jika anda MENUNGGU setahun? Apakah risiko jika anda MELOMPAT sekarang?</p>
+  <textarea placeholder="Tulis di sini..."></textarea>
+</div>
+
+<div class="citation"><strong>Sumber:</strong> Bill Gross, TED Talk (2015). Peter Thiel, <em>Zero to One</em> (Crown Business, 2014) &mdash; "Timing is critical." Sun Tzu, Bab 1. Data Webvan, Instacart, Friendster, Facebook: analisis pasaran daripada CB Insights, Crunchbase, dan laporan tahunan.</div>
+
+<!-- ═══════════════ FACTOR 3: EARTH ═══════════════ -->
+<h2>Faktor Ketiga: Bumi &mdash; Medan Persaingan Anda</h2>
+
+<p>"Earth comprises distances, great and small; danger and security; open ground and narrow passes; the chances of life and death." Faktor ketiga adalah tentang <strong>tempat pertempuran akan berlaku.</strong> Dalam perniagaan, "Bumi" adalah landskap persaingan anda: siapa pemain sedia ada, berapa besar pasaran, di mana pelanggan berkumpul, apa halangan untuk masuk, dan di manakah "jalan sempit" yang memberi kelebihan kepada yang lebih kecil.</p>
+
+<p>Michael Porter, profesor Harvard Business School, memperkenalkan <strong>Five Forces Framework</strong> dalam <em>Competitive Strategy</em> (1980) &mdash; buku yang menjadi asas kepada pengajian strategi perniagaan moden. Porter berhujah bahawa keuntungan sesebuah industri ditentukan oleh kekuatan LIMA KUASA: (1) ancaman pemain baru, (2) kuasa tawar-menawar pembeli, (3) kuasa tawar-menawar pembekal, (4) ancaman produk pengganti, dan (5) persaingan sesama pemain sedia ada.</p>
+
+<p>Ini adalah "Bumi" versi akademik moden. Setiap usahawan perlu memahami kelima-limanya sebelum memasuki mana-mana industri.</p>
+
+<div class="lesson-box">
+<h4>Memetakan "Bumi" Anda &mdash; Soalan Kritikal</h4>
+<ol>
+  <li><strong>Siapa tiga pesaing utama anda?</strong> Namakan mereka. Kaji laman web mereka. Baca ulasan pelanggan mereka. Apakah kelemahan yang boleh anda eksploitasi?</li>
+  <li><strong>Berapa besar pasaran anda?</strong> Berapakah jumlah perbelanjaan pelanggan dalam industri ini setiap tahun? Adakah pasaran ini berkembang (5%+/tahun), stabil, atau mengecut?</li>
+  <li><strong>Di manakah pelanggan anda?</strong> Platform apa? Lokasi geografi mana? Acara industri mana? Jangan teka &mdash; kaji.</li>
+  <li><strong>Apakah halangan untuk masuk?</strong> Modal besar? Lesen kerajaan? Teknologi kompleks? Hubungan industri? Jika mudah untuk masuk, mudah juga untuk orang lain masuk.</li>
+  <li><strong>Apakah kuasa pembeli?</strong> Bolehkah pelanggan beralih ke pesaing dengan mudah? Atau adakah anda menawarkan sesuatu yang membuatkan peralihan itu mahal atau menyusahkan?</li>
+</ol>
+</div>
+
+<p>Clayton Christensen, dalam <em>The Innovator's Dilemma</em> (1997) &mdash; sebuah buku yang Steve Jobs dan Jeff Bezos sebut sebagai salah satu yang paling mempengaruhi pemikiran mereka &mdash; menambah lapisan yang lebih dalam: pemain besar sering gagal bukan kerana mereka tidak cekap, tetapi kerana mereka <strong>terlalu fokus pada pelanggan terbaik mereka dan mengabaikan segmen pasaran yang lebih kecil dan kurang menguntungkan.</strong> Ini membuka ruang untuk pemain baru masuk dari bawah &mdash; apa yang Christensen panggil <em>"disruptive innovation"</em> &mdash; dan akhirnya mengambil alih seluruh pasaran.</p>
+
+<div class="comic-strip">
+  <div class="strip-label">Ilustrasi Kes — Medan Yang Tidak Dikenali</div>
+  <div class="strip-title">Bagaimana Lisa Menemui Jurang Pasaran Melalui Ulasan Google</div>
+  <div class="strip-body">
+    <div class="frame"><div class="scene-label">Babak I</div><div class="scene-icon">&#128270;</div><div class="scene-text">Lisa, pemilik bakeri baru di Shah Alam, meluangkan dua malam membaca 150 ulasan Google untuk lima buah bakeri dalam radius 5km dari lokasinya. Satu aduan muncul berulang kali: "Kenapa semua kedai tutup pukul 6 petang? Saya balik kerja pukul 7, tak pernah sempat singgah."</div></div>
+    <div class="frame"><div class="scene-label">Babak II</div><div class="scene-icon">&#128161;</div><div class="scene-text">Lisa menyemak waktu operasi kelima-lima pesaing. Semuanya: 7 pagi hingga 6 petang. Pasaran pekerja lewat dan ibu bapa yang mengambil anak dari tuisyen pada waktu malam &mdash; langsung tidak dilayan. Lisa menemui <em>jalan sempit</em> yang Sun Tzu maksudkan.</div></div>
+    <div class="frame"><div class="scene-label">Babak III</div><div class="scene-icon">&#9200;</div><div class="scene-text">Lisa mengubah strategi. Waktu operasi: 11 pagi hingga 9 malam. Menu malam: roti segar, kopi, pastri untuk sarapan esok. Tiga bulan pertama sukar. Enam bulan kemudian &mdash; pelanggan malam menyumbang 35% hasil. Tahun pertama: RM1.2 juta, 30% daripadanya dari waktu malam.</div></div>
+    <div class="frame"><div class="scene-label">Pengajaran</div><div class="scene-icon">&#128200;</div><div class="scene-text">Lisa tidak mengalahkan pesaing dengan menjadi lebih baik dalam apa yang mereka lakukan. Dia mengalahkan mereka dengan mencari <strong>medan yang mereka abaikan.</strong> Ulasan Google adalah alat perisikan kompetitif paling murah dan paling berkuasa yang ada pada setiap usahawan.</div></div>
+  </div>
+  <div class="strip-caption">Ini bukan cerita rekaan. Pola ini berulang dalam pelbagai industri: usahawan kecil yang menang dengan mencari ruang yang diabaikan, bukan dengan melawan gergasi secara langsung.</div>
+</div>
+
+<div class="citation"><strong>Sumber:</strong> Michael Porter, <em>Competitive Strategy</em> (Free Press, 1980), Bab 1 &mdash; The Five Forces. Clayton Christensen, <em>The Innovator's Dilemma</em> (Harvard Business Review Press, 1997). Sun Tzu, Bab 1 &mdash; Earth; Bab 10 &mdash; Terrain. Kisah Lisa diadaptasi daripada pola sebenar dalam industri bakeri Malaysia.</div>
+
+<!-- ═══════════════ FACTOR 4: COMMANDER ═══════════════ -->
+<h2>Faktor Keempat: Komander &mdash; Anda Adalah Faktor Penentu</h2>
+
+<p>"The Commander stands for the virtues of wisdom, sincerely, benevolence, courage, and strictness." Lima kualiti ini, yang ditulis 2,500 tahun dahulu, disahkan oleh penyelidikan moden sebagai ciri-ciri pemimpin perniagaan yang berjaya.</p>
+
+<p>Jim Collins, dalam <em>Good to Great</em> (2001) &mdash; sebuah buku yang mengambil masa lima tahun penyelidikan, menganalisis 1,435 syarikat, dan menemui hanya 11 syarikat yang membuat lonjakan dari "baik" ke "hebat" &mdash; mengenal pasti apa yang beliau panggil <strong>"Level 5 Leadership."</strong> Pemimpin Tahap 5 menggabungkan <strong>kerendahan hati peribadi</strong> (<em>personal humility</em>) dengan <strong>keazaman profesional</strong> (<em>professional will</em>). Mereka tidak ego. Mereka melihat ke cermin apabila keadaan buruk &mdash; dan melihat ke luar tingkap apabila keadaan baik.</p>
+
+<div class="framework">
+  <h4>Profil Komander &mdash; Lima Kualiti Menurut Sun Tzu &amp; Validasi Moden</h4>
+  <table>
+    <thead><tr><th style="width:15%">Kualiti</th><th style="width:25%">Maksud Sun Tzu</th><th style="width:30%">Penyelidikan Moden</th><th style="width:30%">Apa Ertinya Untuk Anda</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Kebijaksanaan</strong></td><td>Keupayaan membuat keputusan strategik dengan maklumat yang tidak lengkap. Tidak impulsif.</td><td>Daniel Kahneman, <em>Thinking, Fast and Slow</em> (2011) &mdash; Keputusan terbaik datang dari pemikiran perlahan, bukan reaksi emosi.</td><td>Adakah anda meluangkan masa untuk BERFIKIR sebelum bertindak? Atau adakah anda bertindak mengikut naluri dan kemudian menyesal?</td></tr>
+      <tr><td><strong>Keikhlasan</strong></td><td>Integriti. Amanah. Kata-kata sepadan dengan perbuatan.</td><td>Jim Collins, <em>Good to Great</em> &mdash; Level 5 Leaders "channel their ego away from themselves."</td><td>Adakah pasukan anda PERCAYAKAN anda? Jika mereka hanya TAKUTKAN anda, itu bukan kepimpinan.</td></tr>
+      <tr><td><strong>Kebaikan</strong></td><td>Empati. Peduli terhadap pasukan, pelanggan, dan masyarakat.</td><td>Simon Sinek, <em>Leaders Eat Last</em> (2014) &mdash; Pemimpin yang meletakkan keperluan pasukan di hadapan keperluan sendiri membina kesetiaan yang mendalam.</td><td>Bilakah kali terakhir anda bertanya kepada kakitangan anda: "Apa yang saya boleh bantu?"</td></tr>
+      <tr><td><strong>Keberanian</strong></td><td>Membuat keputusan sukar. Mengambil risiko yang dikira. Tidak lari.</td><td>Ben Horowitz, <em>The Hard Thing About Hard Things</em> (2014) &mdash; "The hard thing isn't knowing the answer. It's making the decision when there IS no good answer."</td><td>Apakah keputusan sukar yang ANDA tangguhkan sekarang? Mengapa?</td></tr>
+      <tr><td><strong>Disiplin</strong></td><td>Standard tinggi. Konsistensi. Tidak kompromi pada kualiti &amp; etika.</td><td>Jocko Willink, <em>Extreme Ownership</em> (2015) &mdash; "Discipline equals freedom."</td><td>Adakah anda konsisten dalam standard anda? Atau adakah standard anda berubah mengikut mood?</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="author-voice">
+  <div class="label">Dari Penulis &mdash; Pemeriksaan Kendiri</div>
+  <p>Di antara lima kualiti di atas, yang mana satu kelemahan terbesar saya? <strong>Keberanian.</strong> Saya menghabiskan terlalu banyak masa menganalisis dan terlalu sedikit masa bertindak. Saya menangguhkan keputusan sukar dengan harapan masalah akan selesai sendiri. Ia tidak pernah selesai sendiri. Ia hanya menjadi lebih besar. Mengakui kelemahan ini adalah langkah pertama untuk memperbaikinya. Apakah kelemahan ANDA? Tuliskannya. Sekarang.</p>
+</div>
+
+<div class="workbook">
+  <div class="wb-label">YOUR TURN &mdash; Latihan 4</div>
+  <h4>Profil Komander Anda</h4>
+  <p style="font-size:.95rem;color:var(--slate);margin-bottom:12px">Nilaikan diri anda pada skala 1&ndash;10 untuk setiap kualiti:</p>
+  <table style="font-size:.9rem"><thead><tr><th>Kualiti</th><th style="width:80px">Skor (1&ndash;10)</th><th>Bukti / Contoh</th></tr></thead><tbody>
+    <tr><td>Kebijaksanaan</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>Keikhlasan</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>Kebaikan</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>Keberanian</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>Disiplin</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </tbody></table>
+  <p class="hint">Kualiti dengan skor TERENDAH adalah keutamaan pembangunan anda untuk 90 hari akan datang. Fokus pada satu dahulu.</p>
+</div>
+
+<div class="citation"><strong>Sumber:</strong> Jim Collins, <em>Good to Great</em> (Harper Business, 2001), Bab 2. Simon Sinek, <em>Leaders Eat Last</em> (Portfolio, 2014). Ben Horowitz, <em>The Hard Thing About Hard Things</em> (Harper Business, 2014). Jocko Willink, <em>Extreme Ownership</em> (St. Martin's Press, 2015). Daniel Kahneman, <em>Thinking, Fast and Slow</em> (FSG, 2011).</div>
+
+<!-- ═══════════════ FACTOR 5: METHOD ═══════════════ -->
+<h2>Faktor Kelima: Kaedah &amp; Disiplin &mdash; Sistem Yang Mendasari Kejayaan</h2>
+
+<p>Faktor terakhir Sun Tzu adalah tentang <strong>organisasi:</strong> "the marshaling of the army in its proper subdivisions, the graduations of rank among the officers, the maintenance of roads by which supplies may reach the army, and the control of military expenditure." Dalam bahasa perniagaan: siapa melakukan apa? Bagaimana keputusan dibuat? Apakah proses operasi? Bagaimana kewangan diurus?</p>
+
+<p>Michael Gerber, dalam <em>The E-Myth Revisited</em> (1986) &mdash; yang akan kita bincangkan dengan lebih mendalam dalam Bab 3 &mdash; menyatakan bahawa majoriti perniagaan kecil gagal kerana <strong>ketiadaan sistem.</strong> Pemiliknya adalah "Technician" yang melakukan semuanya sendiri, tanpa proses bertulis, tanpa struktur yang membolehkan perniagaan berjalan tanpa kehadirannya. Ini adalah kegagalan "Kaedah &amp; Disiplin" versi kontemporari.</p>
+
+<div class="compare-grid">
+  <div class="col red"><h4>&#128308; Tanpa Kaedah &amp; Disiplin</h4>
+    <p>&#10007; Semua maklumat dalam kepala pemilik</p>
+    <p>&#10007; Tiada SOP &mdash; setiap kerja dilakukan secara berbeza</p>
+    <p>&#10007; Jika pemilik sakit, bisnes lumpuh</p>
+    <p>&#10007; Pelanggan dapat pengalaman tidak konsisten</p>
+    <p>&#10007; Scaling mustahil &mdash; terlalu bergantung pada individu</p>
+  </div>
+  <div class="col green"><h4>&#9989; Dengan Kaedah &amp; Disiplin</h4>
+    <p>&#10003; Semua proses didokumentasi dalam SOP ringkas</p>
+    <p>&#10003; Setiap orang tahu tanggungjawab masing-masing</p>
+    <p>&#10003; Bisnes boleh berjalan tanpa pemilik</p>
+    <p>&#10003; Pelanggan dapat pengalaman yang konsisten</p>
+    <p>&#10003; Scaling menjadi mungkin &mdash; sistem yang membawa pertumbuhan</p>
+  </div>
+</div>
+
+<p>Gino Wickman, dalam <em>Traction</em> (2007), memperkenalkan <strong>Entrepreneurial Operating System (EOS)</strong> &mdash; kerangka yang kini digunakan oleh ribuan syarikat untuk membawa disiplin ke dalam operasi harian. Enam komponen EOS: Visi, Data, Proses, Traksi, Isu, dan Orang.</p>
+
+<div class="citation"><strong>Sumber:</strong> Michael Gerber, <em>The E-Myth Revisited</em> (Harper Business, 1986). Gino Wickman, <em>Traction: Get a Grip on Your Business</em> (BenBella Books, 2007). Sun Tzu, Bab 1 &mdash; Method and Discipline.</div>
+
+<!-- ═══════════════ ALI'S RETURN ═══════════════ -->
+<div class="section-break">&#9670; &nbsp; &#9670; &nbsp; &#9670;</div>
+
+<h2>Ali Kembali: Bagaimana Lima Faktor Mengubah Segalanya</h2>
+
+<div class="case-illustration">
+  <div class="label">Kajian Kes — Ali Kembali, Enam Bulan Kemudian</div>
+  <div class="scene">
+    <div class="panel"><div class="number">Transformasi I</div><div class="icon">&#128221;</div><div class="desc">Ali menghabiskan sebulan mendokumentasikan Lima Faktor. Undang-Undang Moralnya: "Saya percaya pekerja bebas di Malaysia memerlukan ruang kerja yang tenang, profesional, dan mampu milik di luar waktu pejabat." Langit: tren kerja jauh semakin meningkat. Bumi: 15 kafe dikaji, satu jurang dikenal pasti. Komander: dia mengakui kelemahan dalam pemasaran &mdash; dan mencari rakan kongsi yang kuat dalam bidang itu. Kaedah: dia menulis SOP sebelum membuka pintu.</div></div>
+    <div class="panel"><div class="number">Transformasi II</div><div class="icon">&#9749;</div><div class="desc">Enam bulan selepas membuka "Ruang Kerja" &mdash; kafe yang direka khusus untuk pekerja bebas, dibuka 7 pagi hingga 11 malam, dengan WiFi berkelajuan tinggi, sudut sunyi, dan kopi tanpa had untuk langganan bulanan. Pelanggannya bukan pembeli kopi sekali lalu &mdash; mereka adalah ahli bulanan yang datang hampir setiap hari. Kadar langganan bulanan: RM150/seorang. Dalam masa tiga bulan: 80 ahli berdaftar.</div></div>
+    <div class="panel"><div class="number">Kesimpulan</div><div class="icon">&#127942;</div><div class="desc">Ali tidak menang kerana dia mempunyai kopi yang TERBAIK. Dia menang kerana dia MEMAHAMI MEDAN sebelum bertempur. Dia tahu siapa pelanggannya. Dia tahu di mana pesaing tidur. Dia tahu kelemahannya sendiri dan mengimbanginya dengan rakan kongsi. Kemenangan Ali telah ditentukan sebelum pintu kafenya dibuka. Inilah maksud sebenar "kenali medan perang."</div></div>
+  </div>
+</div>
+
+<p>Tiga bulan pertama Ali tidak mudah. Ada hari di mana hanya lima pelanggan datang. Tetapi dia tidak panik &mdash; kerana dia TAHU bahawa pasaran wujud. Datanya menyokong keyakinannya. Menjelang bulan keenam, "Ruang Kerja" mencapai titik pulang modal. Menjelang bulan kedua belas, Ali membuka cawangan kedua di Petaling Jaya.</p>
+
+<!-- ═══════════════ CLOSING PUNCH ═══════════════ -->
+<div class="takeaway">
+  <h3>Rumusan Utama &mdash; Bab 1</h3>
+  <ol>
+    <li><strong>Kenali diri sendiri terlebih dahulu &mdash; sebelum pasaran, sebelum pesaing.</strong> Di antara lima kualiti Komander, yang mana kelemahan anda? Tuliskannya. Akui. Kemudian lakukan sesuatu mengenainya. SWOT peribadi adalah langkah pertama yang tidak boleh dilangkau.</li>
+    <li><strong>Lima Faktor Sun Tzu adalah kerangka yang lengkap.</strong> Undang-Undang Moral (mengapa), Langit (masa), Bumi (medan), Komander (kepimpinan), Kaedah (sistem). Jangan abaikan satu pun. Sebuah perniagaan yang hebat dalam empat faktor tetapi lemah dalam satu &mdash; akan gagal kerana faktor yang lemah itu.</li>
+    <li><strong>Data mengalahkan semangat. Setiap masa.</strong> Bill Gross membuktikan: masa adalah 42% kejayaan. Jangan memulakan perniagaan kerana anda "rasa" sudah tiba masanya. Mulakan kerana DATA mengatakan sudah tiba masanya.</li>
+    <li><strong>Pesaing yang tidak dikenali adalah ancaman. Pesaing yang dikaji adalah peluang.</strong> Baca ulasan Google mereka. Lakukan lawatan misteri. Di mana pelanggan mengeluh, di situlah jurang untuk anda.</li>
+    <li><strong>Kemenangan sejati ditentukan sebelum pertempuran bermula.</strong> "Victorious warriors win first and then go to war, while defeated warriors go to war first and then seek to win." Ini bukan sekadar pepatah lama. Ini adalah perbezaan antara Ali yang berjaya dan ribuan usahawan lain yang gagal.</li>
+  </ol>
+</div>
+
+<div class="action-steps">
+  <h3>Langkah Tindakan &mdash; Sebelum Melangkah ke Bab 2</h3>
+  <ol>
+    <li><strong>Dokumenkan Lima Faktor anda.</strong> Ambil sebuah buku nota. Tulis "Lima Faktor Sun Tzu untuk Perniagaan Saya." Untuk setiap faktor, tulis sekurang-kurangnya satu halaman. Jika anda tidak dapat menulis apa-apa untuk sesuatu faktor, itulah kerja rumah anda.</li>
+    <li><strong>Lengkapkan SWOT Peribadi.</strong> 20 minit. Tiada gangguan. Tulis kekuatan, kelemahan, peluang, ancaman &mdash; tentang DIRI ANDA sebagai usahawan. Simpan. Rujuk setiap bulan.</li>
+    <li><strong>Kaji tiga pesaing.</strong> Baca 20+ ulasan Google setiap satu. Catatkan pola aduan. Bina profil satu halaman untuk setiap pesaing. Cari "jalan sempit" &mdash; ruang yang mereka abaikan.</li>
+    <li><strong>Tulis "Apa Yang Saya Tahu Tentang Medan Perang Saya."</strong> Satu halaman penuh. Fakta, bukan andaian. Jika halaman itu kosong, jangan teruskan ke Bab 2 lagi.</li>
+    <li><strong>Cari tiga mentor.</strong> Orang yang telah berniaga 5+ tahun. Jemput minum kopi. Tanya: <em>"Apa yang kamu tahu sekarang yang kamu harap kamu tahu sebelum bermula?"</em> Dengar. Catat.</li>
+  </ol>
+</div>
+
+<!-- ═══════════════ CHAPTER SUMMARY DIAGRAM ═══════════════ -->
+<div class="section-break" style="margin-top:64px">&#9670; &nbsp; &#9670; &nbsp; &#9670;</div>
+
+<h2>Peta Bab 1: Rumusan Visual</h2>
+<p style="text-align:center;color:var(--muted);font-size:.95rem;margin-bottom:28px">Satu pandangan — bagaimana kesemua konsep dalam bab ini saling berkaitan.</p>
+
+<div style="background:var(--white);border:1px solid rgba(0,0,0,.06);padding:32px 28px 24px;margin:32px 0">
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:14px">
+<div style="border:1.5px solid rgba(184,148,62,.3);padding:12px 6px;text-align:center;background:rgba(253,250,244,.5)"><div style="font-family:'DM Sans',sans-serif;font-size:.52rem;letter-spacing:.12em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:4px">Faktor I</div><div style="font-family:'Cormorant Garamond',serif;font-size:.65rem;font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:2px">Undang-Undang Moral</div><div style="font-family:'Merriweather',serif;font-size:.5rem;color:var(--muted);line-height:1.25;font-style:italic">Misi &amp; Tujuan<br>Kenapa bisnes ini mesti wujud?</div></div>
+<div style="border:1.5px solid rgba(184,148,62,.3);padding:12px 6px;text-align:center;background:rgba(253,250,244,.5)"><div style="font-family:'DM Sans',sans-serif;font-size:.52rem;letter-spacing:.12em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:4px">Faktor II</div><div style="font-family:'Cormorant Garamond',serif;font-size:.65rem;font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:2px">Langit</div><div style="font-family:'Merriweather',serif;font-size:.5rem;color:var(--muted);line-height:1.25;font-style:italic">Masa &amp; Musim<br>Adakah sekarang masa yang tepat?</div></div>
+<div style="border:1.5px solid rgba(184,148,62,.3);padding:12px 6px;text-align:center;background:rgba(253,250,244,.5)"><div style="font-family:'DM Sans',sans-serif;font-size:.52rem;letter-spacing:.12em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:4px">Faktor III</div><div style="font-family:'Cormorant Garamond',serif;font-size:.65rem;font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:2px">Bumi</div><div style="font-family:'Merriweather',serif;font-size:.5rem;color:var(--muted);line-height:1.25;font-style:italic">Medan &amp; Persaingan<br>Siapa pesaing? Di mana jurang?</div></div>
+<div style="border:1.5px solid rgba(184,148,62,.3);padding:12px 6px;text-align:center;background:rgba(253,250,244,.5)"><div style="font-family:'DM Sans',sans-serif;font-size:.52rem;letter-spacing:.12em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:4px">Faktor IV</div><div style="font-family:'Cormorant Garamond',serif;font-size:.65rem;font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:2px">Komander</div><div style="font-family:'Merriweather',serif;font-size:.5rem;color:var(--muted);line-height:1.25;font-style:italic">Kualiti Pemimpin<br>5 sifat: Wisdom, Sincerity...</div></div>
+<div style="border:1.5px solid rgba(184,148,62,.3);padding:12px 6px;text-align:center;background:rgba(253,250,244,.5)"><div style="font-family:'DM Sans',sans-serif;font-size:.52rem;letter-spacing:.12em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:4px">Faktor V</div><div style="font-family:'Cormorant Garamond',serif;font-size:.65rem;font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:2px">Kaedah &amp; Disiplin</div><div style="font-family:'Merriweather',serif;font-size:.5rem;color:var(--muted);line-height:1.25;font-style:italic">Sistem &amp; Operasi<br>Ada SOP? Siapa buat apa?</div></div>
+</div>
+<div style="text-align:center;font-size:.85rem;color:var(--gold);letter-spacing:4px;margin-bottom:8px">&#8595; &nbsp; &#8595; &nbsp; &#8595; &nbsp; &#8595; &nbsp; &#8595;</div>
+<div style="background:var(--navy);padding:10px 20px;text-align:center;margin-bottom:10px"><div style="font-family:'Cormorant Garamond',serif;font-size:.85rem;font-weight:700;color:#d4c094">SINTESIS &#8594; KENALI MEDAN PERANG</div><div style="font-family:'Merriweather',serif;font-size:.54rem;color:#8a959e;font-style:italic;margin-top:3px">"Victorious warriors win first and then go to war" &mdash; Sun Tzu</div></div>
+<div style="text-align:center;font-size:.85rem;color:var(--gold);margin-bottom:10px">&#8595;</div>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px">
+<div style="border:1.5px solid rgba(114,47,55,.3);padding:11px 6px;text-align:center;background:rgba(253,250,244,.5)"><div style="font-family:'Cormorant Garamond',serif;font-size:.62rem;font-weight:700;color:var(--burgundy);margin-bottom:2px">Alat Analisis</div><div style="font-family:'Merriweather',serif;font-size:.5rem;color:var(--muted);line-height:1.25;font-style:italic">SWOT Peribadi<br>Competitor Battle Card</div></div>
+<div style="border:1.5px solid rgba(114,47,55,.3);padding:11px 6px;text-align:center;background:rgba(253,250,244,.5)"><div style="font-family:'Cormorant Garamond',serif;font-size:.62rem;font-weight:700;color:var(--burgundy);margin-bottom:2px">Penilaian Kendiri</div><div style="font-family:'Merriweather',serif;font-size:.5rem;color:var(--muted);line-height:1.25;font-style:italic">Profil Komander<br>5 Kualiti Pemimpin</div></div>
+<div style="border:1.5px solid rgba(114,47,55,.3);padding:11px 6px;text-align:center;background:rgba(253,250,244,.5)"><div style="font-family:'Cormorant Garamond',serif;font-size:.62rem;font-weight:700;color:var(--burgundy);margin-bottom:2px">Pencerapan Pasaran</div><div style="font-family:'Merriweather',serif;font-size:.5rem;color:var(--muted);line-height:1.25;font-style:italic">Ulasan Google<br>Lawatan Misteri</div></div>
+</div>
+<div style="text-align:center;font-size:.85rem;color:var(--gold);margin-bottom:10px">&#8595;</div>
+<div style="background:var(--navy);padding:10px 20px;text-align:center;margin-bottom:10px"><div style="font-family:'Cormorant Garamond',serif;font-size:.75rem;font-weight:700;color:#d4c094">KEJELASAN STRATEGIK &mdash; ANDA BERSEDIA UNTUK BAB 2</div></div>
+<div style="text-align:center;font-family:'Cormorant Garamond',serif;font-size:.62rem;font-weight:600;color:var(--navy);font-style:italic">&#9670; "Segala pertempuran dimenangi atau dikalahkan sebelum ia bermula." &#9670;</div>
+<div style="font-family:'DM Sans',sans-serif;font-size:.55rem;letter-spacing:.2em;color:var(--muted);text-transform:uppercase;text-align:center;margin-top:14px">Rajah 1.1 — Peta Konsep Bab 1: Dari Lima Faktor ke Kejelasan Strategik</div>
+</div>
+
+<!-- ═══════════════ CLOSING PUNCH ═══════════════ -->
+<div class="closing-punch">
+  <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;line-height:1.6;color:var(--navy);font-weight:500;letter-spacing:-.01em;text-align:center">
+    "The general who wins a battle makes many calculations in his temple before the battle is fought. The general who loses a battle makes but few calculations beforehand. Thus many calculations lead to victory, and few calculations to defeat. It is by attention to this point that I can foresee who is likely to win or lose."
+  </div>
+  <p style="font-size:.8rem;color:var(--muted);margin-top:16px;font-family:'Cormorant Garamond',serif;letter-spacing:.08em">&mdash; SUN TZU, THE ART OF WAR, BAB 1 &mdash; LAYING PLANS</p>
+  <div style="margin-top:40px">
+    <div style="font-family:'Cormorant Garamond',serif;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:8px">Bab Seterusnya</div>
+    <div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;color:var(--navy);font-weight:600">Rancang Sebelum Serang</div>
+    <div style="font-family:'Merriweather',Georgia,serif;font-size:.95rem;color:var(--slate);margin-top:6px">Dari Lean Canvas ke MVP &mdash; Seni Memulakan Dengan Strategi, Bukan Semangat</div>
+  </div>
+  <p style="font-size:.9rem;color:var(--muted);margin-top:24px;font-family:'Merriweather',Georgia,serif">Anda sudah mengenali medan. Kini tiba masanya untuk merancang strategi. Dalam Bab 2, kita akan membina pelan tindakan anda &mdash; satu halaman, sembilan kotak, yang akan memandu setiap langkah seterusnya.</p>
+</div>
+
+<!-- ═══════════════ FULL SOURCES ═══════════════ -->
+<div class="citation" style="margin-top:64px">
+  <strong>Sumber Rujukan Bab 1:</strong><br>
+  1. Sun Tzu, <em>The Art of War</em> (circa 500 SM). Terjemahan Lionel Giles (1910), Samuel B. Griffith (Oxford University Press, 1963).<br>
+  2. Mark R. McNeilly, <em>Sun Tzu and the Art of Business: Six Strategic Principles for Managers</em> (Oxford University Press).<br>
+  3. Mark Smith, <em>The Entrepreneur's Guide to the Art of War</em> (Arcturus, 2021).<br>
+  4. Simon Sinek, <em>Start With Why: How Great Leaders Inspire Everyone to Take Action</em> (Portfolio, 2009).<br>
+  5. Bill Gross, "The Single Biggest Reason Why Startups Succeed" (TED Talk, 2015).<br>
+  6. Michael Porter, <em>Competitive Strategy: Techniques for Analyzing Industries and Competitors</em> (Free Press, 1980).<br>
+  7. Clayton Christensen, <em>The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail</em> (Harvard Business Review Press, 1997).<br>
+  8. Jim Collins, <em>Good to Great: Why Some Companies Make the Leap... and Others Don't</em> (Harper Business, 2001).<br>
+  9. Michael Gerber, <em>The E-Myth Revisited: Why Most Small Businesses Don't Work and What to Do About It</em> (Harper Business, 1986).<br>
+  10. Gino Wickman, <em>Traction: Get a Grip on Your Business</em> (BenBella Books, 2007).<br>
+  11. Daniel Kahneman, <em>Thinking, Fast and Slow</em> (Farrar, Straus and Giroux, 2011).<br>
+  12. Simon Sinek, <em>Leaders Eat Last: Why Some Teams Come Together and Others Don't</em> (Portfolio, 2014).<br>
+  13. Ben Horowitz, <em>The Hard Thing About Hard Things</em> (Harper Business, 2014).<br>
+  14. Jocko Willink &amp; Leif Babin, <em>Extreme Ownership: How U.S. Navy SEALs Lead and Win</em> (St. Martin's Press, 2015).<br>
+  15. Albert Humphrey, <em>SWOT Analysis Framework</em>, Stanford Research Institute (1960&ndash;1970).
+</div>
+
+<div class="page-footer">Bab 1 daripada 17 &bull; Art of Business &bull; Edisi Premium</div>
+
+</article>
+</body>
+</html>

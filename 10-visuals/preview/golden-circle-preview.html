@@ -1,0 +1,69 @@
+<!DOCTYPE html><html lang="ms"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Golden Circle — Final</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Merriweather:ital,wght@0,300;0,400;0,700&family=DM+Sans:ital,opsz,wght@0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0c1929;--gold:#b8943e;--gold-light:#d4c094;--paper:#fdfaf4;--white:#fefefe;--muted:#5a5f6b}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);display:flex;justify-content:center;align-items:center;min-height:100vh;padding:48px 28px}
+.card{max-width:900px;width:100%;background:var(--white);border:1px solid rgba(0,0,0,.06);padding:52px 44px 40px}
+.card h4{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--navy);text-align:center;margin-bottom:6px;letter-spacing:-.01em}
+.card .sub{font-family:'DM Sans',sans-serif;font-size:.55rem;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;text-align:center;margin-bottom:36px}
+
+.panels{display:flex;gap:0;align-items:stretch}
+.panel{flex:1;padding:48px 32px 36px;text-align:center;display:flex;flex-direction:column;align-items:center}
+
+/* All panels - same top padding ensures text starts at same line */
+/* Labels aligned at top using consistent padding-top */
+
+/* WHY */
+.p-why{background:var(--navy)}
+.p-why .p-label{font-family:'DM Sans',sans-serif;font-size:.6rem;letter-spacing:.18em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:16px}
+.p-why .p-word{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;color:var(--gold-light);line-height:1;margin-bottom:18px}
+.p-why .p-desc{font-family:'Merriweather',serif;font-size:.78rem;color:#8a959e;font-style:italic;line-height:1.55}
+
+/* HOW */
+.p-how{background:rgba(184,148,62,.08);border-left:1px solid rgba(184,148,62,.25);border-right:1px solid rgba(184,148,62,.25)}
+.p-how .p-label{font-family:'DM Sans',sans-serif;font-size:.6rem;letter-spacing:.18em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:16px}
+.p-how .p-word{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;color:var(--navy);line-height:1;margin-bottom:18px}
+.p-how .p-desc{font-family:'Merriweather',serif;font-size:.78rem;color:var(--muted);font-style:italic;line-height:1.55}
+
+/* WHAT */
+.p-what{background:rgba(184,148,62,.03)}
+.p-what .p-label{font-family:'DM Sans',sans-serif;font-size:.6rem;letter-spacing:.18em;color:var(--muted);font-weight:700;text-transform:uppercase;margin-bottom:16px}
+.p-what .p-word{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;color:var(--navy);line-height:1;margin-bottom:18px}
+.p-what .p-desc{font-family:'Merriweather',serif;font-size:.78rem;color:var(--muted);font-style:italic;line-height:1.55}
+
+.connector{display:flex;align-items:center;justify-content:center;width:36px;flex-shrink:0}
+.connector span{font-size:1.2rem;color:var(--gold);font-weight:300}
+
+.flow{text-align:center;font-family:'Cormorant Garamond',serif;font-size:.78rem;font-weight:700;color:var(--gold);letter-spacing:.03em;margin-top:28px}
+.caption{font-family:'DM Sans',sans-serif;font-size:.52rem;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;text-align:center;margin-top:16px}
+@media(max-width:700px){.panels{flex-direction:column}.connector{width:100%;height:20px}.connector span{transform:rotate(90deg)}.p-how{border-left:none;border-right:none;border-top:1px solid rgba(184,148,62,.25);border-bottom:1px solid rgba(184,148,62,.25)}}
+</style></head><body>
+<div class="card">
+<h4>The Golden Circle</h4>
+<div class="sub">Kerangka Kepimpinan &middot; Simon Sinek, Start With Why (2009)</div>
+
+<div class="panels">
+  <div class="panel p-why">
+    <div class="p-label">Titik Permulaan</div>
+    <div class="p-word">WHY</div>
+    <div class="p-desc">Tujuan, sebab, kepercayaan.<br>Kenapa anda wujud?<br>Apa yang anda PERCAYA?</div>
+  </div>
+  <div class="connector"><span>&rarr;</span></div>
+  <div class="panel p-how">
+    <div class="p-label">Lapisan Tengah</div>
+    <div class="p-word">HOW</div>
+    <div class="p-desc">Proses, nilai, pendekatan.<br>Bagaimana anda laksanakan WHY?<br>Apa yang MEMBEZAKAN anda?</div>
+  </div>
+  <div class="connector"><span>&rarr;</span></div>
+  <div class="panel p-what">
+    <div class="p-label">Yang Kelihatan</div>
+    <div class="p-word">WHAT</div>
+    <div class="p-desc">Produk &amp; perkhidmatan.<br>Bukti fizikal WHY &amp; HOW.<br>Setiap syarikat ada WHAT.</div>
+  </div>
+</div>
+
+<div class="flow">Dari DALAM ke LUAR &mdash; WHY &rarr; HOW &rarr; WHAT &mdash; Dari TERAS ke PERMUKAAN</div>
+<div class="caption">The Golden Circle &middot; Simon Sinek, Start With Why (Portfolio, 2009) &middot; TEDx Puget Sound — 60+ juta tontonan</div>
+</div>
+</body></html>

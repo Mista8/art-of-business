@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Art of Business — Brainstorm Report | Buku Strategi Bisnes untuk Usahawan</title>
+<style>
+:root{
+  --gold:#D4AF37; --dark:#1a1a2e; --slate:#16213e; --navy:#0f3460;
+  --red:#e94560; --teal:#0f9b8e; --amber:#f5a623; --white:#f8f9fa;
+  --card:#fff; --border:#e0d5c1; --text:#2c3e50; --muted:#6b7280;
+  --gradient:linear-gradient(135deg,var(--dark),var(--slate));
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#f5f0e8;color:var(--text);line-height:1.7}
+.hero{background:var(--gradient);color:#fff;padding:80px 40px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23D4AF37' fill-opacity='0.08'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.hero h1{font-size:3.2rem;font-weight:800;letter-spacing:-1px;margin-bottom:12px;position:relative}
+.hero h1 span{color:var(--gold)}
+.hero .sub{font-size:1.3rem;opacity:.85;font-weight:300;margin-bottom:24px;position:relative}
+.hero .badge{display:inline-block;background:var(--red);padding:8px 24px;border-radius:24px;font-weight:700;font-size:.9rem;letter-spacing:1px;position:relative}
+.container{max-width:960px;margin:0 auto;padding:40px 24px}
+.section{margin:48px 0}
+.section h2{font-size:2rem;font-weight:800;color:var(--dark);border-left:5px solid var(--gold);padding-left:16px;margin-bottom:24px}
+.section h3{font-size:1.3rem;font-weight:700;color:var(--navy);margin:20px 0 12px}
+.section p{margin:8px 0;color:var(--text)}
+.card{background:var(--card);border-radius:12px;padding:24px;margin:16px 0;box-shadow:0 4px 16px rgba(0,0,0,.06);border:1px solid var(--border);transition:all .2s}
+.card:hover{box-shadow:0 8px 32px rgba(0,0,0,.12);transform:translateY(-2px)}
+.card h4{font-size:1.1rem;font-weight:700;color:var(--navy);margin-bottom:8px}
+.card .tag{display:inline-block;padding:4px 12px;border-radius:12px;font-size:.75rem;font-weight:700;margin-bottom:8px}
+.tag.starter{background:#d4edda;color:#155724}
+.tag.builder{background:#cce5ff;color:#0c5460}
+.tag.master{background:#e8daef;color:#6c3483}
+.tag.sun{background:#fff3cd;color:#856404}
+
+.quote{background:var(--gradient);color:#fff;padding:32px;border-radius:12px;margin:24px 0;text-align:center;font-style:italic;font-size:1.15rem;position:relative}
+.quote::before{content:'\201C';font-size:5rem;position:absolute;top:-20px;left:20px;color:var(--gold);opacity:.5;font-family:serif}
+.quote .author{margin-top:12px;font-size:.9rem;opacity:.8;font-style:normal}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+
+table{width:100%;border-collapse:collapse;margin:16px 0;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+th{background:var(--dark);color:#fff;padding:12px 16px;text-align:left;font-weight:700;font-size:.9rem}
+td{padding:12px 16px;border-bottom:1px solid #eee;font-size:.9rem}
+tr:hover td{background:#faf5e8}
+
+ul,ol{padding-left:20px;margin:8px 0}
+li{margin:4px 0}
+
+.chapter-list{counter-reset:ch}
+.chapter-list li{counter-increment:ch;padding:8px 0;border-bottom:1px solid #eee;display:flex;align-items:baseline;gap:12px}
+.chapter-list li::before{content:counter(ch);background:var(--gold);color:#fff;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem;flex-shrink:0}
+
+.num-big{font-size:3rem;font-weight:800;color:var(--gold);line-height:1}
+.stat-label{font-size:.9rem;color:var(--muted);margin-top:4px}
+
+.principle-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.principle-card{background:#fff;border-radius:12px;padding:20px;border-left:4px solid var(--gold);box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.principle-card .num{font-weight:800;color:var(--gold);font-size:.85rem}
+.principle-card h4{font-size:1rem;margin:4px 0}
+.principle-card .st{font-size:.8rem;color:var(--muted);font-style:italic}
+.principle-card .biz{font-size:.85rem;margin-top:8px}
+.principle-card .ref{font-size:.75rem;color:var(--muted);margin-top:6px;padding-top:6px;border-top:1px solid #eee}
+
+footer{background:var(--dark);color:#fff;text-align:center;padding:40px 24px;margin-top:60px}
+footer .quote{background:transparent;font-size:1rem}
+
+.toc a{color:var(--navy);text-decoration:none;font-weight:600}
+.toc a:hover{color:var(--red)}
+.toc li{list-style:none;padding:4px 0}
+
+@media(max-width:768px){
+  .grid2,.grid3,.principle-grid{grid-template-columns:1fr}
+  .hero h1{font-size:2rem}
+  .hero{padding:48px 20px}
+}
+</style>
+</head>
+<body>
+
+<!-- ====== HERO ====== -->
+<header class="hero">
+  <div class="badge">BRAINSTORM REPORT • MEI 2026</div>
+  <h1>Art of <span>Business</span></h1>
+  <p class="sub">Buku Strategi Bisnes Komprehensif —<br>Gabungan Sun Tzu Art of War & 25 Buku Bisnes Terbaik Dunia<br>Untuk Usahawan Malaysia</p>
+</header>
+
+<div class="container">
+
+<!-- ====== EXECUTIVE SUMMARY ====== -->
+<section class="section">
+  <h2>1. Ringkasan Eksekutif</h2>
+
+  <div class="grid3">
+    <div class="card" style="text-align:center">
+      <div class="num-big">13</div>
+      <div class="stat-label">Prinsip Sun Tzu<br>Diaplikasi ke Bisnes</div>
+    </div>
+    <div class="card" style="text-align:center">
+      <div class="num-big">25+</div>
+      <div class="stat-label">Buku Bisnes Terbaik<br>Dirujuk & Dirangkum</div>
+    </div>
+    <div class="card" style="text-align:center">
+      <div class="num-big">3</div>
+      <div class="stat-label">Segmen Pembaca<br>Starter • Builder • Master</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h4>Konsep Buku</h4>
+    <p><strong>"Art of Business"</strong> adalah buku panduan strategi bisnes komprehensif yang menggabungkan falsafah <strong>Sun Tzu's Art of War</strong> — karya strategi ketenteraan 2,500 tahun — dengan rangkuman ilmu dari <strong>25+ buku bisnes terbaik dunia</strong>. Ditulis dalam Bahasa Melayu moden & profesional, khusus untuk konteks usahawan Malaysia.</p>
+  </div>
+
+  <div class="card" style="border-left:4px solid var(--red)">
+    <h4>Value Proposition</h4>
+    <p><strong>Satu buku. Tiga fasa.</strong> Dari <em>"nak mula bisnes tapi tak tahu macam mana"</em> → <em>"bisnes dah ada tapi stuck"</em> → <em>"dah berjaya tapi nak naik level lagi"</em>. Merangkumi STRATEGI + MINDSET + EXECUTION dalam satu volume.</p>
+  </div>
+</section>
+
+<!-- ====== SUN TZU 13 PRINCIPLES ====== -->
+<section class="section">
+  <h2>2. Sun Tzu's Art of War — 13 Prinsip Untuk Bisnes</h2>
+
+  <p>Berdasarkan research dari <strong>8 sumber</strong> (LinkedPhone, SME Guide, BeFreed/McNeilly, LinkedIn, Perlego/Mark Smith, Asymmetric.pro, Jeremy Haynes, Medium/Dr. Hashim AlZain). Setiap prinsip Sun Tzu diterjemahkan ke strategi bisnes moden — dengan rujukan buku berkaitan.</p>
+
+  <div class="principle-grid">
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 1</div>
+      <h4>Laying Plans — Perancangan Strategik</h4>
+      <div class="st">"The art of war is of vital importance to the State. It is a road either to safety or to ruin."</div>
+      <div class="biz"><strong>Bisnes:</strong> 5 Faktor Sun Tzu = Moral Law (culture), Heaven (market timing), Earth (landscape), Commander (leadership), Method (SOP). SWOT, KPIs, OKRs. "Victorious warriors win first and then go to war."</div>
+      <div class="ref">📖 Good to Great, Measure What Matters, The E-Myth Revisited</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 2</div>
+      <h4>Waging War — Pengurusan Sumber</h4>
+      <div class="st">"There is no instance of a country having benefited from prolonged warfare."</div>
+      <div class="biz"><strong>Bisnes:</strong> Scale strategically — bukan blindly. Focus pada high-ROI (80/20). Cash flow management. Speed is the essence of war — execute fast lepas planning.</div>
+      <div class="ref">📖 Scaling Lean, The 80/20 Principle, Simple Numbers</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 3</div>
+      <h4>Attack by Stratagem — Menang Tanpa Berperang</h4>
+      <div class="st">"Supreme excellence consists in breaking the enemy's resistance without fighting."</div>
+      <div class="biz"><strong>Bisnes:</strong> Blue Ocean — cipta market baru. Strategic partnerships. Brand reputation so kuat customers pilih anda by default. Niche domination.</div>
+      <div class="ref">📖 Blue Ocean Strategy, Zero to One, Start With Why</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 4</div>
+      <h4>Tactical Dispositions — Pertahanan & Kedudukan</h4>
+      <div class="st">"The good fighters of old first put themselves beyond the possibility of defeat."</div>
+      <div class="biz"><strong>Bisnes:</strong> Build moat — competitive advantage susah ditiru. Strong foundation before aggressive growth. Risk management. Customer loyalty = defensive moat.</div>
+      <div class="ref">📖 7 Powers, Competitive Strategy, Built to Last</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 5</div>
+      <h4>Energy — Momentum & Timing</h4>
+      <div class="st">"The momentum of a round rock rolled down a mountain thousands of feet in height."</div>
+      <div class="biz"><strong>Bisnes:</strong> Timing is everything. Small wins → big wins → unstoppable flywheel. Focus economic force on high-impact areas.</div>
+      <div class="ref">📖 Good to Great (Flywheel), Blitzscaling</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 6</div>
+      <h4>Weak Points & Strong — Analisis Persaingan</h4>
+      <div class="st">"Attack weakness, avoid strength. An army may be likened to water."</div>
+      <div class="biz"><strong>Bisnes:</strong> Cari competitor weak points. Market gaps & underserved segments. Jangan lawan gergasi head-on — flank them. Dyson example: innovation, not price war.</div>
+      <div class="ref">📖 The Innovator's Dilemma, Competitive Strategy</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 7</div>
+      <h4>Maneuvering — Fleksibiliti & Adaptasi</h4>
+      <div class="st">"In war, the way is to avoid what is strong and to strike at what is weak."</div>
+      <div class="biz"><strong>Bisnes:</strong> Pivot bila market berubah. Agile vs rigid. Multiple revenue streams. Jangan rigid dengan original plan.</div>
+      <div class="ref">📖 The Lean Startup, Rework, Who Moved My Cheese</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 8</div>
+      <h4>Variation in Tactics — Inovasi Berterusan</h4>
+      <div class="st">"Do not repeat the tactics which have gained you one victory."</div>
+      <div class="biz"><strong>Bisnes:</strong> Past success ≠ future success. Product iteration. A/B testing. Jangan complacent — terus innovate.</div>
+      <div class="ref">📖 Zero to One, The Lean Startup, Innovation & Entrepreneurship</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 9</div>
+      <h4>The Army on the March — Scaling & Growth</h4>
+      <div class="st">"Camp in high places, facing the sun."</div>
+      <div class="biz"><strong>Bisnes:</strong> Expansion strategy — bila, di mana, bagaimana nak scale. Market entry. Supply chain optimization. Hiring & team scaling.</div>
+      <div class="ref">📖 Blitzscaling, Traction, High Growth Handbook</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 10</div>
+      <h4>Terrain — Kenali Pasaran</h4>
+      <div class="st">"Know the enemy and know yourself, and you need not fear the result of a hundred battles."</div>
+      <div class="biz"><strong>Bisnes:</strong> Deep market research. Customer behavior. Market segmentation. Industry trends. Most famous Sun Tzu quote — applied to competitive intelligence.</div>
+      <div class="ref">📖 Competitive Strategy, Seeing What's Next, Bankable Business Plans</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 11</div>
+      <h4>The Nine Situations — Pengurusan Krisis</h4>
+      <div class="st">"Throw your soldiers into positions whence there is no escape."</div>
+      <div class="biz"><strong>Bisnes:</strong> Crisis management. Burning the boats commitment. Pivot or persevere. Cash reserve. Every business faces crises — how you respond defines you.</div>
+      <div class="ref">📖 The Hard Thing About Hard Things, Extreme Ownership, Principles</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 12</div>
+      <h4>Attack by Fire — Kejutan & Disruption</h4>
+      <div class="st">"The attack by fire is the most powerful of all attacks."</div>
+      <div class="biz"><strong>Bisnes:</strong> Disruptive innovation. Marketing campaigns with buzz. First-mover advantage. Bold strategic moves at critical timing.</div>
+      <div class="ref">📖 Zero to One, Purple Cow, Launch</div>
+    </div>
+
+    <div class="principle-card">
+      <div class="num">PRINSIP 13</div>
+      <h4>The Use of Spies — Market Intelligence</h4>
+      <div class="st">"Foreknowledge cannot be gotten from ghosts and spirits."</div>
+      <div class="biz"><strong>Bisnes:</strong> Competitive intelligence systems. Data analytics. Market research. Social listening. Guna DATA, bukan agak-agak. Invest in good intelligence.</div>
+      <div class="ref">📖 Competing in the Age of AI, Measure What Matters, The Personal MBA</div>
+    </div>
+
+  </div>
+
+  <div class="quote">
+    "If you know the enemy and know yourself, you need not fear the result of a hundred battles.<br>If you know yourself but not the enemy, for every victory gained you will also suffer a defeat.<br>If you know neither the enemy nor yourself, you will succumb in every battle."
+    <div class="author">— Sun Tzu, The Art of War (500 SM)</div>
+  </div>
+</section>
+
+<!-- ====== 15 BEST BUSINESS BOOKS ====== -->
+<section class="section">
+  <h2>3. 15 Buku Bisnes Paling Berpengaruh</h2>
+  <p>Disenaraikan berdasarkan kekerapan muncul dalam 8 curated lists (Personal MBA, Startup Club, Enterprise Chronicles, Book Analyst Hub, New Trader U, Systemology, Businessology, Patrick Weeks).</p>
+
+  <h3>A. Fundamental — Untuk Yang Nak Mula Bisnes <span class="tag starter">STARTER</span></h3>
+  <table>
+    <tr><th>#</th><th>Buku</th><th>Author</th><th>Kenapa Penting</th></tr>
+    <tr><td>1</td><td><strong>The Lean Startup</strong></td><td>Eric Ries</td><td>MVP, validated learning, build-measure-learn. #1 paling banyak disyorkan.</td></tr>
+    <tr><td>2</td><td><strong>The E-Myth Revisited</strong></td><td>Michael Gerber</td><td>Technician vs Entrepreneur mindset. Work ON business, not IN business.</td></tr>
+    <tr><td>3</td><td><strong>Zero to One</strong></td><td>Peter Thiel</td><td>Innovation, monopoly vs competition, contrarian thinking.</td></tr>
+    <tr><td>4</td><td><strong>Start With Why</strong></td><td>Simon Sinek</td><td>Purpose-driven business. Golden Circle concept.</td></tr>
+    <tr><td>5</td><td><strong>Rich Dad Poor Dad</strong></td><td>Robert Kiyosaki</td><td>Financial mindset, asset vs liability. Mindset shift pekerja → usahawan.</td></tr>
+  </table>
+
+  <h3>B. Strategi & Scaling — Untuk Yang Dah Ada Bisnes <span class="tag builder">BUILDER</span></h3>
+  <table>
+    <tr><th>#</th><th>Buku</th><th>Author</th><th>Kenapa Penting</th></tr>
+    <tr><td>6</td><td><strong>Good to Great</strong></td><td>Jim Collins</td><td>Level 5 Leadership, Hedgehog Concept, Flywheel — dari good ke great.</td></tr>
+    <tr><td>7</td><td><strong>Blue Ocean Strategy</strong></td><td>Kim & Mauborgne</td><td>Cipta uncontested market, bukan lawan dalam red ocean berdarah.</td></tr>
+    <tr><td>8</td><td><strong>Traction</strong></td><td>Gino Wickman</td><td>EOS — Entrepreneurship Operating System untuk run business dengan rhythm.</td></tr>
+    <tr><td>9</td><td><strong>Blitzscaling</strong></td><td>Reid Hoffman</td><td>Speed over efficiency dalam hyper-growth phase.</td></tr>
+    <tr><td>10</td><td><strong>7 Powers</strong></td><td>Hamilton Helmer</td><td>How to build lasting moat — competitive advantage yang sustainable.</td></tr>
+  </table>
+
+  <h3>C. Mindset & Self-Mastery — Self-Improvement <span class="tag master">MASTER</span></h3>
+  <table>
+    <tr><th>#</th><th>Buku</th><th>Author</th><th>Kenapa Penting</th></tr>
+    <tr><td>11</td><td><strong>Atomic Habits</strong></td><td>James Clear</td><td>Small habits → big results. Systems over goals. #1 self-help bisnes.</td></tr>
+    <tr><td>12</td><td><strong>Think and Grow Rich</strong></td><td>Napoleon Hill</td><td>Mindset kekayaan — desire + faith + persistence = success. Klasik 1937.</td></tr>
+    <tr><td>13</td><td><strong>The 7 Habits</strong></td><td>Stephen Covey</td><td>Proactive, begin with end in mind, first things first. 40M+ copies sold.</td></tr>
+    <tr><td>14</td><td><strong>The Hard Thing About Hard Things</strong></td><td>Ben Horowitz</td><td>Real talk — crisis, layoffs, tough CEO decisions.</td></tr>
+    <tr><td>15</td><td><strong>Deep Work</strong></td><td>Cal Newport</td><td>Focus = superpower dalam dunia distracted. Rules for focused success.</td></tr>
+  </table>
+
+  <h3>D. Honorable Mentions</h3>
+  <div class="grid3">
+    <div class="card"><h4>📖 The 4-Hour Workweek</h4><p>Tim Ferriss — Automation, lifestyle design, escape 9-5.</p></div>
+    <div class="card"><h4>📖 $100M Offers</h4><p>Alex Hormozi — Grand slam offers, sales psychology, pricing.</p></div>
+    <div class="card"><h4>📖 Extreme Ownership</h4><p>Jocko Willink — Navy SEAL leadership, total accountability.</p></div>
+    <div class="card"><h4>📖 The Psychology of Money</h4><p>Morgan Housel — Financial behavior, wealth is what you don't see.</p></div>
+    <div class="card"><h4>📖 The Innovator's Dilemma</h4><p>Clayton Christensen — Why great companies fail, disruption theory.</p></div>
+    <div class="card"><h4>📖 Shoe Dog</h4><p>Phil Knight — The real, gritty, messy story of building Nike.</p></div>
+  </div>
+</section>
+
+<!-- ====== TARGET AUDIENCE ====== -->
+<section class="section">
+  <h2>4. 3 Segmen Pembaca</h2>
+
+  <div class="grid3">
+    <div class="card" style="border-top:4px solid #28a745">
+      <span class="tag starter">SEGMEN 1</span>
+      <h3>🟢 The Starter</h3>
+      <p><strong>Nak Mula Bisnes</strong></p>
+      <ul>
+        <li>Tak tahu nak mula dari mana</li>
+        <li>Takut gagal & risiko</li>
+        <li>Modal terhad</li>
+        <li>Idea ada tapi tak reti execute</li>
+      </ul>
+      <p style="margin-top:12px"><strong>Sun Tzu:</strong> Ch.1 Laying Plans, Ch.4 Tactical Dispositions, Ch.10 Terrain</p>
+      <p><strong>Buku:</strong> Lean Startup, E-Myth, Zero to One, $100 Startup, Rich Dad</p>
+      <p style="margin-top:8px"><strong>Bab:</strong> 1–5</p>
+    </div>
+
+    <div class="card" style="border-top:4px solid #007bff">
+      <span class="tag builder">SEGMEN 2</span>
+      <h3>🔵 The Builder</h3>
+      <p><strong>Dah Ada Bisnes Nak Scale</strong></p>
+      <ul>
+        <li>Bisnes plateau, tak grow</li>
+        <li>Owner-dependent — owner = bottleneck</li>
+        <li>Team & cash flow issues</li>
+        <li>Competition semakin sengit</li>
+      </ul>
+      <p style="margin-top:12px"><strong>Sun Tzu:</strong> Ch.3 Attack by Stratagem, Ch.5-7, Ch.9 Army on March</p>
+      <p><strong>Buku:</strong> Good to Great, Blue Ocean, Traction, Blitzscaling, 7 Powers</p>
+      <p style="margin-top:8px"><strong>Bab:</strong> 6–11</p>
+    </div>
+
+    <div class="card" style="border-top:4px solid #6c3483">
+      <span class="tag master">SEGMEN 3</span>
+      <h3>🟣 The Master</h3>
+      <p><strong>Self-Improvement</strong></p>
+      <ul>
+        <li>Burnout & stress</li>
+        <li>Lack of focus, distracted</li>
+        <li>Leadership loneliness</li>
+        <li>Limiting beliefs, growth stalled</li>
+      </ul>
+      <p style="margin-top:12px"><strong>Sun Tzu:</strong> Ch.8 Variation, Ch.11 Nine Situations, Commander Qualities</p>
+      <p><strong>Buku:</strong> Atomic Habits, Think & Grow Rich, 7 Habits, Deep Work</p>
+      <p style="margin-top:8px"><strong>Bab:</strong> 12–17</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====== BOOK STRUCTURE ====== -->
+<section class="section">
+  <h2>5. Struktur Buku — 17 Bab + Appendix</h2>
+
+  <h3>PART 1: The Art of Starting <span class="tag starter">BAB 1–5</span></h3>
+  <ol class="chapter-list">
+    <li><div><strong>Kenali Medan Perang</strong> &mdash; Market research, SWOT, kenali diri & kompetitor<br><small>Sun Tzu Ch.1,10 • Competitive Strategy, Bankable Business Plans</small></div></li>
+    <li><div><strong>Rancang Sebelum Serang</strong> &mdash; Business plan, MVP, validation, lean canvas<br><small>Sun Tzu Ch.1,4 • The Lean Startup, Business Model Generation</small></div></li>
+    <li><div><strong>Mindset Usahawan</strong> &mdash; Financial mindset, technician vs entrepreneur, asset building<br><small>Rich Dad Poor Dad, The E-Myth Revisited</small></div></li>
+    <li><div><strong>Mula Dengan Kenapa</strong> &mdash; Purpose, vision, mission, Golden Circle<br><small>Start With Why • Zero to One</small></div></li>
+    <li><div><strong>Bootstrap ke Berjaya</strong> &mdash; Mula dengan modal kecil, iterate, jual dulu baru bina<br><small>The $100 Startup, The Lean Startup, Rework</small></div></li>
+  </ol>
+
+  <h3>PART 2: The Art of Winning <span class="tag builder">BAB 6–11</span></h3>
+  <ol class="chapter-list" start="6">
+    <li><div><strong>Menang Tanpa Berperang</strong> &mdash; Blue ocean, niche domination, strategic positioning<br><small>Sun Tzu Ch.3 • Blue Ocean Strategy, Start With Why</small></div></li>
+    <li><div><strong>Serang Kelemahan Lawan</strong> &mdash; Competitive analysis, market gaps, differentiation<br><small>Sun Tzu Ch.6 • Competitive Strategy, The Innovator's Dilemma</small></div></li>
+    <li><div><strong>Momentum & Timing</strong> &mdash; Flywheel effect, scaling strategy, pivot with purpose<br><small>Sun Tzu Ch.5,7 • Good to Great, Blitzscaling</small></div></li>
+    <li><div><strong>Sistem Untuk Scale</strong> &mdash; SOP, delegation, automation, EOS framework<br><small>Traction, The E-Myth Revisited, SYSTEMology</small></div></li>
+    <li><div><strong>Marketing & Sales Mastery</strong> &mdash; Grand slam offers, storybrand, sales systems<br><small>$100M Offers, Building a StoryBrand, SPIN Selling</small></div></li>
+    <li><div><strong>Money & Metrics</strong> &mdash; KPIs, OKRs, financial intelligence, pricing power<br><small>Measure What Matters, Simple Numbers, Financial Intelligence</small></div></li>
+  </ol>
+
+  <h3>PART 3: The Art of Mastery <span class="tag master">BAB 12–17</span></h3>
+  <ol class="chapter-list" start="12">
+    <li><div><strong>Atomic Habits untuk Usahawan</strong> &mdash; Habit stacking, 1% better daily, systems over goals<br><small>Atomic Habits, The Compound Effect</small></div></li>
+    <li><div><strong>Deep Work & Fokus</strong> &mdash; Focus = competitive advantage, digital minimalism<br><small>Deep Work, Essentialism, The One Thing</small></div></li>
+    <li><div><strong>Leadership in Crisis</strong> &mdash; Tough decisions, accountability, extreme ownership<br><small>The Hard Thing About Hard Things, Extreme Ownership, Principles</small></div></li>
+    <li><div><strong>The 7 Habits of Business Masters</strong> &mdash; Proactive, begin with end, synergy, sharpen the saw<br><small>The 7 Habits of Highly Effective People</small></div></li>
+    <li><div><strong>Mindset Kekayaan</strong> &mdash; Desire + faith + persistence, wealth mindset, asset building<br><small>Think and Grow Rich, The Psychology of Money, Rich Dad Poor Dad</small></div></li>
+    <li><div><strong>The Commander's Character</strong> &mdash; Wisdom, sincerity, benevolence, courage, strictness<br><small>Sun Tzu Commander Qualities • Good to Great Level 5 Leadership</small></div></li>
+  </ol>
+
+  <h3>Appendix</h3>
+  <div class="grid2">
+    <div class="card"><strong>A.</strong> 13 Prinsip Sun Tzu — Quick Reference Card (1 halaman)</div>
+    <div class="card"><strong>B.</strong> Recommended Reading List — 25 Buku Bisnes dengan rating</div>
+    <div class="card"><strong>C.</strong> Business Plan Template — 1-Halaman Lean Canvas</div>
+    <div class="card"><strong>D.</strong> SWOT Analysis Worksheet — Printable</div>
+    <div class="card"><strong>E.</strong> The Entrepreneur's Self-Assessment — Scorecard peribadi</div>
+    <div class="card"><strong>F.</strong> Glossary — Istilah bisnes penting</div>
+  </div>
+</section>
+
+<!-- ====== CONTENT STRATEGY ====== -->
+<section class="section">
+  <h2>6. Strategi Kandungan</h2>
+
+  <div class="grid2">
+    <div class="card">
+      <h4>🖊️ Tone & Style</h4>
+      <ul>
+        <li>Bahasa Melayu moden & profesional</li>
+        <li>Practical & actionable — setiap bab ada action steps</li>
+        <li>Story-driven — case studies, analogi Sun Tzu</li>
+        <li>Malaysian context — contoh bisnes tempatan</li>
+        <li>Quotable — key takeaways di hujung bab</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>📊 Visual Elements</h4>
+      <ul>
+        <li>Infographics — 13 Prinsip Sun Tzu</li>
+        <li>Frameworks — SWOT, Lean Canvas, Flywheel</li>
+        <li>Comparison tables — Red Ocean vs Blue Ocean</li>
+        <li>Chapter summaries — visual recap</li>
+        <li>Worksheets — fill-in sendiri</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>📦 Delivery Formats</h4>
+      <ul>
+        <li><strong>PDF eBook</strong> — utama (200-250 ms)</li>
+        <li><strong>HTML interactive</strong> — online reading</li>
+        <li><strong>Audiobook potential</strong> — skrip audio</li>
+        <li><strong>Workbook companion</strong> — berasingan</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>📏 Spesifikasi</h4>
+      <ul>
+        <li>17 Bab + 6 Appendix</li>
+        <li>~200-250 halaman</li>
+        <li>Bahasa Melayu (dengan istilah Inggeris)</li>
+        <li>Target: Usahawan Malaysia, 25-55 tahun</li>
+        <li>Level: Intermediate business reader</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ====== NEXT STEPS ====== -->
+<section class="section">
+  <h2>7. Next Steps</h2>
+
+  <table>
+    <tr><th>Fasa</th><th>Status</th><th>Tindakan</th></tr>
+    <tr><td>1. Research</td><td style="color:var(--teal);font-weight:700">✅ COMPLETE</td><td>Sun Tzu 13 prinsip + 25 buku bisnes — 16 sources</td></tr>
+    <tr><td>2. Blueprint Approval</td><td style="color:var(--amber);font-weight:700">⬜ PENDING</td><td>User review struktur kandungan & 17 bab</td></tr>
+    <tr><td>3. Chapter Drafting</td><td>⬜ PENDING</td><td>Tulis 17 bab + 6 appendix — DeepDoc writing</td></tr>
+    <tr><td>4. Visual Design</td><td>⬜ PENDING</td><td>Infographics, diagrams, frameworks — SVG/Canva</td></tr>
+    <tr><td>5. Assembly</td><td>⬜ PENDING</td><td>PDF professional + HTML interactive</td></tr>
+    <tr><td>6. Final QA & Delivery</td><td>⬜ PENDING</td><td>Proofread, design review, export</td></tr>
+  </table>
+</section>
+
+<!-- ====== RESEARCH SOURCES ====== -->
+<section class="section">
+  <h2>8. Research Sources</h2>
+
+  <div class="grid2">
+    <div class="card">
+      <h4>🎯 Sun Tzu Business Sources</h4>
+      <ol>
+        <li>linkedphone.com — Full Art of War summary</li>
+        <li>smeguide.net — 5 principles for SME</li>
+        <li>befreed.ai — McNeilly's 6 strategic principles</li>
+        <li>LinkedIn — 13 principles business implementation</li>
+        <li>perlego.com — Mark Smith Entrepreneur's Guide</li>
+        <li>asymmetric.pro — 10 essential lessons</li>
+        <li>jeremyhaynes.com — Tactical business applications</li>
+        <li>medium.com — Art of War for Small Business</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h4>📚 Business Book Lists Sources</h4>
+      <ol start="9">
+        <li>personalmba.com — Josh Kaufman 99 Best Books</li>
+        <li>systemology.com — David Jenyns 12 Books</li>
+        <li>startup.club — Top 25 Books 2026</li>
+        <li>enterprisechronicles.com — 15 Top Books 2026</li>
+        <li>ptweeks.com — Patrick Weeks Reading Order</li>
+        <li>newtraderu.com — 10 Books Built Entrepreneurs</li>
+        <li>businessology.biz — Self-Help Business Books</li>
+        <li>bookanalysthub.com — Top 100 All Time</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+</div><!-- /container -->
+
+<footer>
+  <div class="quote" style="background:transparent;font-size:1.1rem">
+    "Victorious warriors win first and then go to war,<br>while defeated warriors go to war first and then seek to win."
+    <div class="author">— Sun Tzu, The Art of War</div>
+  </div>
+  <p style="margin-top:16px;opacity:.7">Art of Business Brainstorm Report &copy; 2026</p>
+</footer>
+
+</body>
+</html>
